@@ -1,0 +1,2677 @@
+{
+ "formato": "ideario-catalogo",
+ "version": 12,
+ "actualizado": "2026-11-22",
+ "tarjetas": [
+  {
+   "id": "der-juicio-previo",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Garantías constitucionales",
+   "titulo": "Juicio previo",
+   "texto": "El artículo 18 de la Constitución Nacional dispone que ningún habitante de la Nación puede ser penado sin juicio previo fundado en ley anterior al hecho del proceso, ni juzgado por comisiones especiales. Para imponer una pena hace falta un proceso judicial previo, regido por una ley que ya existía cuando ocurrió el hecho.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué exige el artículo 18 de la Constitución Nacional para que una persona pueda ser penada?",
+     "respuesta": "Juicio previo fundado en ley anterior al hecho del proceso."
+    },
+    {
+     "pregunta": "Completá: ningún habitante puede ser penado sin ____ fundado en ley anterior al hecho del proceso.",
+     "respuesta": "Juicio previo."
+    }
+   ],
+   "fuente": "Constitución Nacional, art. 18",
+   "autor": "",
+   "enlace": "https://www.argentina.gob.ar/normativa/nacional/804/texto",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "garantías",
+    "proceso penal"
+   ],
+   "vinculos": [
+    "der-declarar",
+    "der-defensa"
+   ]
+  },
+  {
+   "id": "der-declarar",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Garantías constitucionales",
+   "titulo": "Nadie puede ser obligado a declarar contra sí mismo",
+   "texto": "El artículo 18 de la Constitución Nacional establece que nadie puede ser obligado a declarar contra sí mismo. En el mismo artículo dispone que nadie puede ser arrestado sino en virtud de orden escrita de autoridad competente.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué garantía del artículo 18 protege a la persona frente a la autoincriminación?",
+     "respuesta": "Nadie puede ser obligado a declarar contra sí mismo."
+    },
+    {
+     "pregunta": "¿Qué exige el artículo 18 para que una persona pueda ser arrestada?",
+     "respuesta": "Orden escrita de autoridad competente."
+    }
+   ],
+   "fuente": "Constitución Nacional, art. 18",
+   "autor": "",
+   "enlace": "https://www.argentina.gob.ar/normativa/nacional/804/texto",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "garantías",
+    "proceso penal"
+   ],
+   "vinculos": [
+    "der-juicio-previo",
+    "der-defensa"
+   ]
+  },
+  {
+   "id": "der-defensa",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Garantías constitucionales",
+   "titulo": "Defensa en juicio e inviolabilidad del domicilio",
+   "texto": "El artículo 18 de la Constitución Nacional declara inviolable la defensa en juicio de la persona y de los derechos. También declara inviolables el domicilio, la correspondencia epistolar y los papeles privados, y remite a una ley para determinar en qué casos y con qué justificativos puede procederse a su allanamiento y ocupación.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué declara inviolable el artículo 18 respecto del proceso?",
+     "respuesta": "La defensa en juicio de la persona y de los derechos."
+    },
+    {
+     "pregunta": "Según el artículo 18, ¿quién determina los casos en que puede allanarse un domicilio?",
+     "respuesta": "Una ley, que fija los casos y los justificativos."
+    }
+   ],
+   "fuente": "Constitución Nacional, art. 18",
+   "autor": "",
+   "enlace": "https://www.argentina.gob.ar/normativa/nacional/804/texto",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "garantías"
+   ],
+   "vinculos": [
+    "der-juicio-previo",
+    "der-declarar"
+   ]
+  },
+  {
+   "id": "der-reserva",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Garantías constitucionales",
+   "titulo": "Principio de reserva",
+   "texto": "El artículo 19 de la Constitución Nacional establece que las acciones privadas de los hombres que de ningún modo ofendan al orden y a la moral pública, ni perjudiquen a un tercero, están reservadas a Dios y exentas de la autoridad de los magistrados. Agrega que ningún habitante será obligado a hacer lo que no manda la ley, ni privado de lo que ella no prohíbe.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué acciones quedan exentas de la autoridad de los magistrados según el artículo 19?",
+     "respuesta": "Las acciones privadas que no ofendan al orden ni a la moral pública ni perjudiquen a un tercero."
+    },
+    {
+     "pregunta": "Completá: ningún habitante será obligado a hacer lo que no manda la ley, ni privado de ____.",
+     "respuesta": "Lo que ella no prohíbe."
+    }
+   ],
+   "fuente": "Constitución Nacional, art. 19",
+   "autor": "",
+   "enlace": "https://www.argentina.gob.ar/normativa/nacional/804/texto",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "garantías",
+    "libertad"
+   ],
+   "vinculos": [
+    "der-igualdad"
+   ]
+  },
+  {
+   "id": "der-igualdad",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Igualdad",
+   "titulo": "Igualdad ante la ley",
+   "texto": "El artículo 16 de la Constitución Nacional establece que la Nación no admite prerrogativas de sangre ni de nacimiento, que no hay fueros personales ni títulos de nobleza y que todos sus habitantes son iguales ante la ley. Agrega que todos son admisibles en los empleos sin otra condición que la idoneidad, y que la igualdad es la base del impuesto y de las cargas públicas.",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuál es la única condición que el artículo 16 admite para acceder a los empleos?",
+     "respuesta": "La idoneidad."
+    },
+    {
+     "pregunta": "Según el artículo 16, ¿cuál es la base del impuesto y de las cargas públicas?",
+     "respuesta": "La igualdad."
+    }
+   ],
+   "fuente": "Constitución Nacional, art. 16",
+   "autor": "",
+   "enlace": "https://www.argentina.gob.ar/normativa/nacional/804/texto",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "garantías",
+    "igualdad"
+   ],
+   "vinculos": [
+    "der-reserva"
+   ]
+  },
+  {
+   "id": "der-amparo",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Amparo",
+   "titulo": "Acción de amparo",
+   "texto": "El artículo 43 de la Constitución Nacional permite a toda persona interponer una acción expedita y rápida de amparo, siempre que no exista otro medio judicial más idóneo, contra actos u omisiones de autoridades públicas o de particulares que, en forma actual o inminente, lesionen, restrinjan, alteren o amenacen, con arbitrariedad o ilegalidad manifiesta, derechos reconocidos por la Constitución, un tratado o una ley. El juez puede declarar la inconstitucionalidad de la norma en que se funde el acto u omisión lesiva.",
+   "preguntas": [
+    {
+     "pregunta": "¿Contra quiénes procede la acción de amparo del artículo 43?",
+     "respuesta": "Contra actos u omisiones de autoridades públicas o de particulares."
+    },
+    {
+     "pregunta": "¿Qué requisito de subsidiariedad fija el artículo 43 para el amparo?",
+     "respuesta": "Que no exista otro medio judicial más idóneo."
+    }
+   ],
+   "fuente": "Constitución Nacional, art. 43",
+   "autor": "",
+   "enlace": "https://www.argentina.gob.ar/normativa/nacional/804/texto",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "amparo",
+    "garantías"
+   ],
+   "vinculos": []
+  },
+  {
+   "id": "inf-fsrs",
+   "version": 1,
+   "tema": "Informática",
+   "subtema": "Algoritmos",
+   "titulo": "Qué es FSRS",
+   "texto": "FSRS es un algoritmo abierto que calcula cuándo conviene repasar cada tarjeta. Trabaja con tres variables de la memoria: dificultad, estabilidad y recuperabilidad. Se ejecuta por completo en el propio dispositivo y se adapta a la memoria de cada persona. Ideario lo usa para programar las preguntas de repaso.",
+   "preguntas": [
+    {
+     "pregunta": "¿Con qué tres variables de la memoria trabaja FSRS?",
+     "respuesta": "Dificultad, estabilidad y recuperabilidad."
+    }
+   ],
+   "fuente": "Repositorio oficial de FSRS",
+   "autor": "",
+   "enlace": "https://github.com/open-spaced-repetition/free-spaced-repetition-scheduler",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "algoritmos",
+    "memoria"
+   ],
+   "vinculos": [
+    "inf-pwa"
+   ]
+  },
+  {
+   "id": "inf-service-worker",
+   "version": 1,
+   "tema": "Informática",
+   "subtema": "Web",
+   "titulo": "Trabajador de servicio (service worker)",
+   "texto": "Un trabajador de servicio es un programa que el navegador ejecuta aparte de la página. Cuando la aplicación pide un recurso dentro de su alcance, el trabajador de servicio intercepta el pedido y actúa como un intermediario de red, incluso sin conexión. Así puede responder con copias guardadas y permitir que una aplicación web funcione offline.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué hace un trabajador de servicio con los pedidos de la aplicación?",
+     "respuesta": "Los intercepta y actúa como intermediario de red, incluso sin conexión."
+    }
+   ],
+   "fuente": "web.dev, Learn PWA: Service workers",
+   "autor": "",
+   "enlace": "https://web.dev/learn/pwa/service-workers",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "web",
+    "PWA"
+   ],
+   "vinculos": [
+    "inf-pwa"
+   ]
+  },
+  {
+   "id": "inf-pwa",
+   "version": 1,
+   "tema": "Informática",
+   "subtema": "Web",
+   "titulo": "Aplicación web progresiva (PWA)",
+   "texto": "Una aplicación web progresiva es una aplicación web que, con un trabajador de servicio y un archivo de manifiesto, puede instalarse en el dispositivo como una aplicación independiente y funcionar sin conexión. Ideario está hecha de esa forma.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué dos características permite sumar una PWA a una aplicación web común?",
+     "respuesta": "Instalarse como aplicación independiente y funcionar sin conexión."
+    }
+   ],
+   "fuente": "MDN Web Docs, CycleTracker: Service workers",
+   "autor": "",
+   "enlace": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Tutorials/CycleTracker/Service_workers",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "web",
+    "PWA"
+   ],
+   "vinculos": [
+    "inf-service-worker",
+    "inf-fsrs"
+   ]
+  },
+  {
+   "id": "eco-ipc",
+   "version": 1,
+   "tema": "Economía",
+   "subtema": "Precios",
+   "titulo": "Índice de precios al consumidor (IPC)",
+   "texto": "El IPC que elabora el INDEC mide la variación de los precios de un conjunto de bienes y servicios representativos del gasto de consumo de los hogares, en comparación con los precios de un período base. Es el indicador con el que se mide la inflación minorista.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué mide el IPC del INDEC?",
+     "respuesta": "La variación de los precios de bienes y servicios representativos del consumo de los hogares respecto de un período base."
+    }
+   ],
+   "fuente": "INDEC, Precios al consumidor",
+   "autor": "",
+   "enlace": "https://www.indec.gob.ar/Nivel4/Tema/3/5/31",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "inflación",
+    "INDEC"
+   ],
+   "vinculos": [
+    "eco-nucleo",
+    "eco-ipc-octubre-2026"
+   ]
+  },
+  {
+   "id": "eco-nucleo",
+   "version": 1,
+   "tema": "Economía",
+   "subtema": "Precios",
+   "titulo": "Inflación núcleo",
+   "texto": "El INDEC divide el IPC en tres categorías: núcleo, estacionales y regulados. La inflación núcleo excluye las variaciones de los precios regulados y de los bienes y servicios con comportamiento estacional, por lo que se usa para observar la tendencia de fondo de los precios.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué categorías excluye la inflación núcleo?",
+     "respuesta": "Los precios regulados y los estacionales."
+    }
+   ],
+   "fuente": "Universidad Nacional del Sur, Ecodata: IPC e inflación",
+   "autor": "",
+   "enlace": "https://www.ecodata.uns.edu.ar/wp-content/uploads/2024/11/IPC-e-inflacion.docx-1.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "inflación"
+   ],
+   "vinculos": [
+    "eco-ipc"
+   ]
+  },
+  {
+   "id": "eco-ipc-octubre-2026",
+   "version": 1,
+   "tema": "Economía",
+   "subtema": "Coyuntura",
+   "titulo": "IPC de octubre de 2026",
+   "texto": "Según el informe técnico del INDEC publicado el 12 de noviembre de 2026, el nivel general del IPC registró en octubre de 2026 una variación de 2,2% respecto del mes anterior. En septiembre la variación mensual había sido de 1,9%.",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuánto varió el IPC en octubre de 2026 según el INDEC?",
+     "respuesta": "2,2% mensual."
+    }
+   ],
+   "fuente": "INDEC, informe técnico del 12/11/2026",
+   "autor": "",
+   "enlace": "https://www.indec.gob.ar/Nivel4/Tema/3/5/31/0",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "inflación",
+    "coyuntura"
+   ],
+   "vinculos": [
+    "eco-ipc"
+   ]
+  },
+  {
+   "id": "fin-tna-tea",
+   "version": 1,
+   "tema": "Finanzas",
+   "subtema": "Tasas",
+   "titulo": "TNA y TEA",
+   "texto": "La tasa nominal anual (TNA) expresa el interés de un año sin considerar la capitalización de los intereses. La tasa efectiva anual (TEA) sí la considera: refleja cuánto rinde o cuesta realmente una operación si los intereses se reinvierten. Por eso, para comparar productos conviene mirar la TEA. El BCRA regula cómo deben expresarse y calcularse estas tasas.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué diferencia a la TEA de la TNA?",
+     "respuesta": "La TEA considera la capitalización de los intereses; la TNA no."
+    },
+    {
+     "pregunta": "¿Qué tasa conviene mirar para comparar productos financieros?",
+     "respuesta": "La tasa efectiva anual (TEA)."
+    }
+   ],
+   "fuente": "BCRA, Texto ordenado \"Tasas de interés en las operaciones de crédito\"",
+   "autor": "",
+   "enlace": "https://www.bcra.gob.ar/archivos/Pdfs/Texord/t-tasint.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "tasas",
+    "plazo fijo"
+   ],
+   "vinculos": [
+    "fin-uva"
+   ]
+  },
+  {
+   "id": "fin-uva",
+   "version": 1,
+   "tema": "Finanzas",
+   "subtema": "Inversiones",
+   "titulo": "Plazo fijo UVA precancelable",
+   "texto": "El plazo fijo UVA ajusta el capital por la Unidad de Valor Adquisitivo, que sigue la inflación. En la modalidad precancelable que ofrece el Banco Provincia, el plazo mínimo es de 90 días y el titular puede retirar el dinero a partir del día 30, en cuyo caso cobra una tasa fija de precancelación menor. Las condiciones dependen de cada entidad y de la normativa vigente del BCRA.",
+   "preguntas": [
+    {
+     "pregunta": "En el plazo fijo UVA precancelable del Banco Provincia, ¿desde qué día puede retirarse el dinero?",
+     "respuesta": "Desde el día 30."
+    }
+   ],
+   "fuente": "Banco Provincia, Plazo Fijo UVA Cancelación Anticipada",
+   "autor": "",
+   "enlace": "https://www.bancoprovincia.com.ar/mvc/productos/inversiones/Plazo_Fijo_uva_cancel_ant/Plazo_Fijo_uva_ca_info_gral",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "plazo fijo",
+    "UVA",
+    "inflación"
+   ],
+   "vinculos": [
+    "fin-tna-tea",
+    "eco-ipc"
+   ]
+  },
+  {
+   "id": "pol-presupuesto-2027",
+   "version": 1,
+   "tema": "Política argentina",
+   "subtema": "Congreso",
+   "titulo": "Presupuesto 2027: dictamen en Diputados",
+   "texto": "El 17 de noviembre de 2026, el oficialismo consiguió en la comisión de Presupuesto y Hacienda de la Cámara de Diputados el dictamen de mayoría del proyecto de Presupuesto 2027, con el respaldo de bloques aliados. El presidente de la comisión, Bertie Benegas Lynch, informó 27 firmas sobre 49 integrantes. El plan es tratarlo en el recinto el miércoles 25 de noviembre.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué obtuvo el oficialismo el 17/11/2026 sobre el Presupuesto 2027?",
+     "respuesta": "El dictamen de mayoría en la comisión de Presupuesto y Hacienda de Diputados."
+    },
+    {
+     "pregunta": "¿Para qué fecha se previó el tratamiento en el recinto?",
+     "respuesta": "El miércoles 25 de noviembre de 2026."
+    }
+   ],
+   "fuente": "Perfil y La Capital de Mar del Plata, 17/11/2026",
+   "autor": "",
+   "enlace": "https://perfil.com/politica/discapacidad-rutas-y-universidades-el-gobierno-cedio-ante-sus-aliados-para-conseguir-dictamen-del-presupuesto-2027-avmeu3P1XoeP",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "Congreso",
+    "presupuesto"
+   ],
+   "vinculos": []
+  },
+  {
+   "id": "int-cumbre-shenzhen",
+   "version": 1,
+   "tema": "Novedades internacionales",
+   "subtema": "Diplomacia",
+   "titulo": "Cumbre de Trump, Xi y Putin en Shenzhen",
+   "texto": "El 19 de noviembre de 2026, en el marco de la cumbre de APEC en Shenzhen, China, Donald Trump, Xi Jinping y Vladímir Putin mantuvieron una reunión trilateral. Según Euronews, acercaron posturas sobre Ucrania y el desarme nuclear sin alcanzar acuerdos, y se comprometieron a reducir el riesgo nuclear y sostener la estabilidad estratégica.",
+   "preguntas": [
+    {
+     "pregunta": "¿Dónde se reunieron Trump, Xi y Putin el 19/11/2026?",
+     "respuesta": "En Shenzhen, China, en el marco de APEC."
+    }
+   ],
+   "fuente": "Euronews, 19/11/2026",
+   "autor": "",
+   "enlace": "https://es.euronews.com/2026/11/19/trump-asegura-eeuu-china-quieren-colaborar-poner-fin-guerra-ucrania",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "APEC",
+    "Ucrania"
+   ],
+   "vinculos": []
+  },
+  {
+   "id": "int-canarias",
+   "version": 1,
+   "tema": "Novedades internacionales",
+   "subtema": "Migraciones",
+   "titulo": "Naufragio frente a Senegal y llegadas a Canarias",
+   "texto": "El 19 de noviembre de 2026, Euronews informó un naufragio frente a Senegal con al menos un muerto y decenas de desaparecidos, en una embarcación con migrantes rumbo a España. Ocurre en medio de un fuerte aumento de salidas hacia las Islas Canarias: más de 11.000 llegadas en las dos primeras semanas de noviembre.",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuántas llegadas a Canarias informó Euronews en las dos primeras semanas de noviembre de 2026?",
+     "respuesta": "Más de 11.000."
+    }
+   ],
+   "fuente": "Euronews, 19/11/2026",
+   "autor": "",
+   "enlace": "https://es.euronews.com/2026/11/19/un-naufragio-en-senegal-deja-al-menos-un-muerto-y-decenas-de-desaparecidos-rumbo-a-espana",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "migraciones",
+    "España"
+   ],
+   "vinculos": [
+    "int-frontex"
+   ]
+  },
+  {
+   "id": "int-frontex",
+   "version": 1,
+   "tema": "Novedades internacionales",
+   "subtema": "Migraciones",
+   "titulo": "Frontex refuerza la vigilancia al sur de Creta",
+   "texto": "Frontex, la agencia europea de fronteras, refuerza la vigilancia en las aguas de Creta, Grecia, ante el aumento de migrantes que llegan desde Libia. Euronews acompañó el 19 de noviembre de 2026 al buque patrulla letón Valpas, que opera al sur de la isla.",
+   "preguntas": [
+    {
+     "pregunta": "¿Desde dónde llegan los migrantes que motivan el refuerzo de Frontex en Creta?",
+     "respuesta": "Desde Libia."
+    }
+   ],
+   "fuente": "Euronews, 19/11/2026",
+   "autor": "",
+   "enlace": "https://es.euronews.com/2026/11/19/frontex-patrulla-las-aguas-de-creta-ante-el-aumento-de-migrantes-desde-libia",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "migraciones",
+    "Unión Europea"
+   ],
+   "vinculos": [
+    "int-canarias"
+   ]
+  },
+  {
+   "id": "der-santillan",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal",
+   "titulo": "Santillán: el querellante y el debido proceso",
+   "texto": "En \"Santillán\" (1998) la Corte Suprema sostuvo que el legislador puede regular cómo participa el querellante en la acción penal, pero que todo aquel a quien la ley le reconoce personería para actuar en juicio está amparado por la garantía del debido proceso del artículo 18 de la Constitución. Esa garantía asegura a todos los litigantes por igual el derecho a obtener una sentencia fundada previo juicio llevado en legal forma. La Corte agregó que la exigencia de acusación, como forma sustancial del proceso, no distingue entre acusador público y privado.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué garantía ampara al querellante según \"Santillán\"?",
+     "respuesta": "El debido proceso del art. 18 CN: el derecho a una sentencia fundada previo juicio en legal forma."
+    },
+    {
+     "pregunta": "¿La exigencia de acusación distingue entre acusador público y privado?",
+     "respuesta": "No. Según la Corte, el requisito no hace distingo entre ambos."
+    }
+   ],
+   "fuente": "CSJN, \"Santillán, Francisco Agustín s/ recurso de casación\", Fallos 321:2021, 13/08/1998",
+   "autor": "",
+   "enlace": "https://sjconsulta.csjn.gov.ar/sjconsulta/documentos/verDocumentoSumario.html?idDocumentoSumario=6819",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "querella",
+    "debido proceso",
+    "CSJN"
+   ],
+   "vinculos": [
+    "der-defensa",
+    "der-querellante-imputado"
+   ]
+  },
+  {
+   "id": "der-mouviel",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Garantías constitucionales",
+   "titulo": "Mouviel: no hay delito ni pena sin ley del Congreso",
+   "texto": "En \"Mouviel\" (1957) la Corte Suprema declaró inconstitucional la condena a arresto fundada en edictos policiales sobre \"desórdenes\" y \"escándalo\". Razonó que configurar o definir faltas es una facultad de estricto carácter legislativo, reservada al Congreso, que no puede delegarse en la Policía ni en el Poder Ejecutivo. La facultad de juzgar contravenciones no incluye la de crearlas. La Corte afirmó la vigencia estricta del principio \"nullum crimen, nulla poena sine lege\" del artículo 18 de la Constitución, y advirtió que los edictos policiales son un instrumento de opresión de las libertades públicas.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué declaró la Corte en \"Mouviel\" sobre los edictos policiales?",
+     "respuesta": "Que no pueden crear faltas ni penas: definirlas es facultad exclusiva del Congreso (principio de legalidad, art. 18 CN)."
+    },
+    {
+     "pregunta": "¿Juzgar contravenciones habilita a definirlas?",
+     "respuesta": "No. La facultad de juzgar no comprende la de configurar o definir las faltas."
+    }
+   ],
+   "fuente": "CSJN, \"Mouviel, Raúl Oscar y otros s/ desórdenes\", 17/05/1957",
+   "autor": "",
+   "enlace": "https://pensamientopenal.com.ar/fallos/14893-mouviel-facultades-legislativas-delegacion-inconstitucionalidad",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "legalidad",
+    "división de poderes",
+    "CSJN"
+   ],
+   "vinculos": [
+    "der-juicio-previo"
+   ]
+  },
+  {
+   "id": "der-retencion-requisitos",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Retención indebida: qué exige el tipo",
+   "texto": "La retención indebida (art. 173, inc. 2, Código Penal) presupone que la cosa se transfirió a título de tenencia, no de dominio. La víctima debe haber entregado una cosa mueble en depósito, comisión, administración u otro título que produzca obligación de entregar o devolver. En lo subjetivo, la conducta es dolosa: el autor sabe que la cosa es ajena y tiene la intención de no restituirla en el tiempo pactado. Así lo sostuvo la Sala VI de la Cámara del Crimen al confirmar un procesamiento por un vehículo dado en comodato por 90 días, con fecha de devolución e intimaciones posteriores.",
+   "preguntas": [
+    {
+     "pregunta": "¿A qué título debe haberse entregado la cosa en la retención indebida?",
+     "respuesta": "A título de tenencia (depósito, comisión, administración u otro que obligue a entregar o devolver), no de dominio."
+    },
+    {
+     "pregunta": "¿Qué exige el tipo en lo subjetivo?",
+     "respuesta": "Dolo: saber que la cosa es ajena y querer no restituirla en el tiempo pactado."
+    }
+   ],
+   "fuente": "CNCrimCorr, Sala VI, \"M., D. C. s/ procesamiento\", CCC 65471/2018/CA1, 04/04/2019",
+   "autor": "",
+   "enlace": "https://www.pensamientopenal.com.ar/system/files/2019/07/fallos47855.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "defraudación",
+    "retención indebida"
+   ],
+   "vinculos": [
+    "der-retencion-intimacion",
+    "der-retencion-fungibles"
+   ]
+  },
+  {
+   "id": "der-retencion-intimacion",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Retención indebida sin fecha cierta: hace falta intimar",
+   "texto": "Cuando no hay un documento firmado que fije una fecha cierta de devolución, la Sala VI de la Cámara del Crimen exigió una intimación fehaciente para tener por configurada la retención indebida. En el caso, la carta documento no llegó porque el imputado se había mudado y los reclamos telefónicos no dejaron constancia: la Sala confirmó el sobreseimiento. A contrario, si el título fija una fecha cierta de restitución, el vencimiento de ese plazo marca el momento de la retención.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué hace falta para la retención indebida si no hay fecha cierta de devolución?",
+     "respuesta": "Una intimación fehaciente al tenedor."
+    },
+    {
+     "pregunta": "¿Alcanzan los reclamos telefónicos sin constancia?",
+     "respuesta": "No: en el caso se confirmó el sobreseimiento por falta de notificación fehaciente."
+    }
+   ],
+   "fuente": "CNCrimCorr, Sala VI, \"M., M. A. s/ procesamiento\", CCC 11057/2012/CA2, 07/06/2013",
+   "autor": "",
+   "enlace": "https://www.pensamientopenal.com.ar/system/files/2014/12/Fallos37179.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "defraudación",
+    "retención indebida",
+    "intimación"
+   ],
+   "vinculos": [
+    "der-retencion-requisitos"
+   ]
+  },
+  {
+   "id": "der-retencion-fungibles",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Dinero entregado sin individualizar: no hay retención indebida",
+   "texto": "La Sala IV de la Cámara del Crimen sostuvo que el dinero, por ser un bien fungible, cuando no fue individualizado no se rige por las reglas del depósito regular. Su entrega no genera un deber de restituir cuya omisión configure la retención indebida del art. 173, inc. 2, del Código Penal. Además, la figura exige que los bienes se hayan dado en depósito, comisión, administración u otro título con obligación de devolver: las entregas hechas dentro de una relación de pareja, como liberalidad, no reúnen ese requisito.",
+   "preguntas": [
+    {
+     "pregunta": "¿Por qué la entrega de dinero no individualizado no configura retención indebida?",
+     "respuesta": "Porque es fungible: no rigen las reglas del depósito regular y no nace un deber de restituir esa misma cosa."
+    },
+    {
+     "pregunta": "¿Una liberalidad dentro de una relación de pareja cumple el título que exige el tipo?",
+     "respuesta": "No: falta la obligación de entregar o devolver."
+    }
+   ],
+   "fuente": "CNCrimCorr, Sala IV, \"M., C. C. s/ sobreseimiento\", CCC 17186/2023/CA1, 13/08/2024",
+   "autor": "",
+   "enlace": "https://pensamientopenal.com.ar/fallos/91441-cnacc-simple-mentira-no-es-ardid-suficiente-estafa-sobreseimiento",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "defraudación",
+    "retención indebida"
+   ],
+   "vinculos": [
+    "der-retencion-requisitos",
+    "der-estafa-simple-mentira"
+   ]
+  },
+  {
+   "id": "der-estafa-simple-mentira",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Estafa: la simple mentira no es ardid",
+   "texto": "Para la Sala IV de la Cámara del Crimen, la simple mentira no constituye el ardid o engaño que exige la estafa. Sin el despliegue de una puesta en escena (\"mise en scène\") que le dé respaldo objetivo, la mentira carece de idoneidad para afectar en lo sustancial la decisión de la víctima. En el caso, ocultar otra relación o faltar a la verdad sobre asuntos familiares quedó fuera del derecho penal, y se confirmó el sobreseimiento. La Sala recordó también que la denuncia debe contar con elementos objetivos que le den probabilidad y seriedad (art. 193 CPPN).",
+   "preguntas": [
+    {
+     "pregunta": "¿Basta una simple mentira para el ardid de la estafa?",
+     "respuesta": "No: hace falta una puesta en escena que le dé respaldo objetivo e idoneidad para engañar."
+    },
+    {
+     "pregunta": "¿Cómo se llama la teoría que exige una puesta en escena?",
+     "respuesta": "Teoría de la \"mise en scène\"."
+    }
+   ],
+   "fuente": "CNCrimCorr, Sala IV, \"M., C. C. s/ sobreseimiento\", CCC 17186/2023/CA1, 13/08/2024",
+   "autor": "",
+   "enlace": "https://pensamientopenal.com.ar/fallos/91441-cnacc-simple-mentira-no-es-ardid-suficiente-estafa-sobreseimiento",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "estafa",
+    "ardid",
+    "defraudación"
+   ],
+   "vinculos": [
+    "der-retencion-fungibles"
+   ]
+  },
+  {
+   "id": "der-embargo-sin-actor-civil",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal",
+   "titulo": "Embargo aunque no haya actor civil",
+   "texto": "La Sala IV de la Cámara del Crimen hizo lugar al recurso del querellante y aumentó el monto del embargo. Sostuvo que la cuantía debe limitarse al daño efectivo que surja, a primera vista, de las constancias de la causa, aun cuando el potencial actor civil no se haya constituido como tal. El embargo es una medida cautelar económica que asegura la pena pecuniaria, la indemnización civil derivada del delito y las costas del proceso, entre ellas los honorarios de los letrados de la querella.",
+   "preguntas": [
+    {
+     "pregunta": "¿Puede computarse la indemnización en el embargo si no hay actor civil constituido?",
+     "respuesta": "Sí: la cuantía se limita al daño efectivo que surja prima facie de la causa, aunque no haya actor civil."
+    },
+    {
+     "pregunta": "¿Qué asegura el embargo en el proceso penal?",
+     "respuesta": "La pena pecuniaria, la indemnización civil derivada del delito y las costas."
+    }
+   ],
+   "fuente": "CNCrimCorr, Sala IV, \"Angelone, L. M. y otros s/ embargo\", CCC 61948/18, 02/07/2021",
+   "autor": "",
+   "enlace": "https://www.pensamientopenal.com.ar/fallos/89347-cnacc-embargo-acoge-recurso-querellante-particular-y-dispone-aumento-del-monto-del",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "embargo",
+    "querella",
+    "medidas cautelares"
+   ],
+   "vinculos": [
+    "der-santillan"
+   ]
+  },
+  {
+   "id": "der-administracion-hecho-unico",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Administración fraudulenta: un hecho único",
+   "texto": "Según la Sala IV de la Cámara del Crimen, las distintas acciones de infidelidad o abuso realizadas bajo un mismo mandato constituyen un hecho único y global de administración fraudulenta (art. 173, inc. 7, Código Penal). La administración es un concepto jurídico indivisible, con un único designio y una sola rendición de cuentas final. Cada acto infiel no multiplica el delito, y desdoblarlo violaría el principio \"non bis in idem\". La Sala citó en apoyo el precedente \"Pompas\" de la Corte Suprema (2002).",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuántos delitos hay si se cometen varios actos infieles bajo un mismo mandato?",
+     "respuesta": "Uno solo: un hecho único y global de administración fraudulenta."
+    },
+    {
+     "pregunta": "¿Qué principio se violaría al desdoblar esos actos?",
+     "respuesta": "El \"non bis in idem\"."
+    }
+   ],
+   "fuente": "CNCrimCorr, Sala IV, \"Q., R. M. y otro s/ sobreseimiento\", CCC 46464/2011/CA2, 17/04/2015",
+   "autor": "",
+   "enlace": "https://pensamientopenal.com.ar/fallos/41800-administracion-fraudulenta-art-173-inc-7-cp-prescripcion-rechazada-hecho-unico-y",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "administración fraudulenta",
+    "concurso"
+   ],
+   "vinculos": [
+    "der-administracion-prescripcion"
+   ]
+  },
+  {
+   "id": "der-administracion-prescripcion",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Administración fraudulenta: desde cuándo prescribe",
+   "texto": "El artículo 63 del Código Penal dispone que la prescripción corre desde la medianoche del día en que se cometió el delito o, si es continuo, desde que cesó. En la administración fraudulenta, la Sala IV de la Cámara del Crimen computó el plazo desde el perjuicio, que no siempre coincide con el acto infiel: según el caso, el punto de partida puede ser la rendición de cuentas o el cese del autor como administrador. En el caso tomó el fin del mandato sin rendición final, y el llamado a indagatoria posterior interrumpió el curso de la prescripción.",
+   "preguntas": [
+    {
+     "pregunta": "¿Desde cuándo puede computarse la prescripción en la administración fraudulenta?",
+     "respuesta": "Desde el perjuicio, que puede ubicarse en la rendición de cuentas o en el cese como administrador."
+    },
+    {
+     "pregunta": "¿Qué acto interrumpió la prescripción en el caso?",
+     "respuesta": "El llamado a prestar declaración indagatoria."
+    }
+   ],
+   "fuente": "CNCrimCorr, Sala IV, \"Q., R. M. y otro s/ sobreseimiento\", CCC 46464/2011/CA2, 17/04/2015",
+   "autor": "",
+   "enlace": "https://pensamientopenal.com.ar/fallos/41800-administracion-fraudulenta-art-173-inc-7-cp-prescripcion-rechazada-hecho-unico-y",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "administración fraudulenta",
+    "prescripción"
+   ],
+   "vinculos": [
+    "der-administracion-hecho-unico"
+   ]
+  },
+  {
+   "id": "der-querellante-imputado",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal",
+   "titulo": "No se puede ser querellante e imputado por hechos conexos",
+   "texto": "La Sala 1 de la Cámara Nacional de Casación en lo Criminal y Correccional confirmó la falta de acción para querellar de quienes estaban imputados en una causa acumulada por hechos íntimamente vinculados con los que denunciaban. El voto del juez Bruzzone sostuvo que una parte no puede, por un mismo hecho o por hechos conexos, revestir la doble calidad de imputado y querellante: quien es acusado no puede ser a la vez acusador. En la instancia anterior, la mayoría entendió que la incompatibilidad rige aunque no se haya ordenado la indagatoria.",
+   "preguntas": [
+    {
+     "pregunta": "¿Puede alguien ser querellante e imputado por hechos conexos?",
+     "respuesta": "No: la doble calidad de acusador y acusado es incompatible."
+    },
+    {
+     "pregunta": "Según la mayoría de la Sala 7, ¿hace falta la indagatoria para que rija la incompatibilidad?",
+     "respuesta": "No: rige aunque no se haya ordenado la indagatoria."
+    }
+   ],
+   "fuente": "CNCCC, Sala 1, \"Dos Santos Ferreira, Yuri Nehuen s/ incidente de falta de acción\", CCC 20329/2022/1/CNC1, reg. 1021/24, 03/07/2024",
+   "autor": "",
+   "enlace": "https://www.cij.gov.ar/create/d/sentencia-SGU-2427333b-25aa-4075-9595-410d4175e333.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "querella",
+    "legitimación"
+   ],
+   "vinculos": [
+    "der-santillan"
+   ]
+  },
+  {
+   "id": "der-coaccion",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Amenazas y coacción (art. 149 bis CP)",
+   "texto": "El artículo 149 bis del Código Penal tiene dos figuras. En el primer párrafo, quien hace uso de amenazas para alarmar o amedrentar a una o más personas tiene prisión de seis meses a dos años; la pena es de uno a tres años si se emplean armas o si las amenazas son anónimas. En el segundo párrafo, quien hace uso de amenazas con el propósito de obligar a otro a hacer, no hacer o tolerar algo contra su voluntad tiene prisión o reclusión de dos a cuatro años. La diferencia está en la finalidad: en la coacción la amenaza es el medio para doblegar la voluntad de la víctima y obtener de ella una conducta determinada, por ejemplo que abandone una función o que cambie una declaración. Es un delito doloso.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué distingue la coacción de la amenaza simple?",
+     "respuesta": "La finalidad: obligar a la víctima a hacer, no hacer o tolerar algo contra su voluntad."
+    },
+    {
+     "pregunta": "¿Qué pena tiene la coacción del art. 149 bis, segundo párrafo?",
+     "respuesta": "Prisión o reclusión de dos a cuatro años."
+    },
+    {
+     "pregunta": "¿Cuándo se agrava la amenaza simple?",
+     "respuesta": "Si se emplean armas o si es anónima: uno a tres años."
+    }
+   ],
+   "fuente": "Código Penal de la Nación, art. 149 bis",
+   "autor": "",
+   "enlace": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/16546/texact.htm",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "amenazas",
+    "coacción",
+    "libertad individual"
+   ],
+   "vinculos": []
+  },
+  {
+   "id": "der-sobreseimiento-procesamiento",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal",
+   "titulo": "Sobreseimiento y procesamiento: dos estándares",
+   "texto": "En el Código Procesal Penal de la Nación (ley 23.984), el sobreseimiento cierra definitiva e irrevocablemente el proceso respecto del imputado (art. 335). Procede cuando la acción penal se extinguió, el hecho no se cometió, no encuadra en una figura legal, no fue cometido por el imputado o media una causa de justificación, inimputabilidad, inculpabilidad o excusa absolutoria (art. 336). Por ese efecto definitivo, la causal debe surgir con certeza. El procesamiento, en cambio, se dicta cuando hay elementos de convicción suficientes para estimar que existe un hecho delictuoso y que el imputado es culpable como partícipe (art. 306): basta la probabilidad, no la certeza.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué estándar exige el procesamiento del art. 306 CPPN?",
+     "respuesta": "Elementos de convicción suficientes: probabilidad, no certeza."
+    },
+    {
+     "pregunta": "¿Qué efecto tiene el sobreseimiento según el art. 335 CPPN?",
+     "respuesta": "Cierra definitiva e irrevocablemente el proceso respecto del imputado."
+    }
+   ],
+   "fuente": "Código Procesal Penal de la Nación (ley 23.984), arts. 306, 335 y 336",
+   "autor": "",
+   "enlace": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/383/texact.htm",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "sobreseimiento",
+    "procesamiento",
+    "estándar probatorio"
+   ],
+   "vinculos": [
+    "der-prescripcion-previa",
+    "der-embargo-rubros"
+   ]
+  },
+  {
+   "id": "der-prescripcion-previa",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal",
+   "titulo": "La prescripción se resuelve antes que el fondo",
+   "texto": "Desde Fallos 186:289 (1940), la Corte Suprema sostiene que la prescripción de la acción penal es una cuestión de orden público: se produce de pleno derecho, debe declararse de oficio y debe resolverse en forma previa a cualquier decisión sobre el fondo (entre otros, Fallos 311:2205 y 322:300). Puede declararla cualquier tribunal y en cualquier instancia. Por eso, cuando los hechos podrían estar prescriptos, el tribunal debe tratar primero esa cuestión, aun antes de examinar los agravios sobre el fondo. La Corte declaró que esta doctrina es de seguimiento obligatorio para todos los tribunales del país.",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuándo debe resolverse la prescripción de la acción penal?",
+     "respuesta": "En forma previa a cualquier decisión sobre el fondo."
+    },
+    {
+     "pregunta": "¿Por qué puede declararse de oficio?",
+     "respuesta": "Porque es de orden público y opera de pleno derecho."
+    }
+   ],
+   "fuente": "CSJN, doctrina de Fallos 186:289, 311:2205 y 322:300, entre otros",
+   "autor": "",
+   "enlace": "https://pensamientopenal.com.ar/index.php/fallos/89700-csjn-criterio-resolver-prescripcion-materia-penal",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "prescripción",
+    "orden público",
+    "CSJN"
+   ],
+   "vinculos": [
+    "der-administracion-prescripcion",
+    "der-sobreseimiento-procesamiento"
+   ]
+  },
+  {
+   "id": "der-embargo-rubros",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal",
+   "titulo": "Embargo al procesar: qué cubre",
+   "texto": "Al dictar el auto de procesamiento, el juez ordena el embargo de bienes del imputado o del civilmente demandado en cantidad suficiente para garantizar la pena pecuniaria, la indemnización civil y las costas (art. 518 CPPN). Si no hay bienes o no alcanzan, puede decretarse la inhibición, y las medidas también pueden dictarse antes del procesamiento si hay peligro en la demora. Las costas comprenden la tasa de justicia, los honorarios de abogados, procuradores y peritos, y los demás gastos de la causa (art. 533). Como varios rubros dependen de hechos futuros, el monto es provisorio y puede ajustarse después.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué garantiza el embargo del art. 518 CPPN?",
+     "respuesta": "La pena pecuniaria, la indemnización civil y las costas."
+    },
+    {
+     "pregunta": "¿Qué rubros comprenden las costas según el art. 533 CPPN?",
+     "respuesta": "Tasa de justicia, honorarios de abogados, procuradores y peritos, y demás gastos de la causa."
+    }
+   ],
+   "fuente": "Código Procesal Penal de la Nación (ley 23.984), arts. 518 y 533",
+   "autor": "",
+   "enlace": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/383/texact.htm",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "embargo",
+    "costas",
+    "medidas cautelares"
+   ],
+   "vinculos": [
+    "der-embargo-sin-actor-civil",
+    "der-sobreseimiento-procesamiento"
+   ]
+  },
+  {
+   "id": "der-caba-querella-autonoma",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal CABA",
+   "titulo": "CABA: la querella puede seguir sola",
+   "texto": "En el Código Procesal Penal de la Ciudad (Ley 2.303), cuando el Ministerio Público Fiscal desiste por alguna de las causales previstas, la querella puede continuar con el ejercicio de la acción pública \"bajo las formalidades de los de acción privada\" (art. 11, último párrafo). Lo mismo prevé el art. 221 si la querella no está de acuerdo con la clausura provisional y la Fiscalía no quiere acompañarla al debate. No se trata de promover una acción nueva: continúa la acción quien ya era querellante. La Sala III de la Cámara rechazó, por mayoría, la inconstitucionalidad de esa facultad (\"G., G. C.\", 2022).",
+   "preguntas": [
+    {
+     "pregunta": "¿Puede la querella seguir sola en CABA si la Fiscalía desiste?",
+     "respuesta": "Sí, bajo las formalidades de los delitos de acción privada (art. 11, último párrafo, CPPCABA)."
+    },
+    {
+     "pregunta": "¿Qué prevé el art. 221 CPPCABA ante la clausura provisional?",
+     "respuesta": "Si la Fiscalía no acompaña a la víctima al debate, el proceso sigue bajo la forma de la acción privada."
+    }
+   ],
+   "fuente": "CPPCABA (Ley 2.303), arts. 11 y 221; Cámara de Apelaciones en lo Penal, Contravencional y de Faltas de la Ciudad, Sala III, \"G., G. C.\", causa 80873-2021-0, 09/09/2022",
+   "autor": "",
+   "enlace": "https://juristeca.jusbaires.gob.ar/compilacion-normativa-juristeca/ley-2303/",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "querella",
+    "acción pública",
+    "CABA"
+   ],
+   "vinculos": [
+    "der-caba-desistimiento-tacito",
+    "der-santillan"
+   ]
+  },
+  {
+   "id": "der-caba-desistimiento-tacito",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal CABA",
+   "titulo": "CABA: desistimiento tácito por 30 días sin impulso",
+   "texto": "El art. 269, inc. 1°, del Código Procesal Penal de la Ciudad tiene por desistida la acción privada cuando el querellante o su mandatario no instan el procedimiento durante treinta días. Aunque está en el título de la acción privada, rige también para la querella que continúa sola una acción pública, porque el art. 11 la somete a esas formalidades. Así lo aplicó la Sala II en \"Barsky\" (2014): desde que la querella supo que el trámite seguía bajo esas formas no hizo ningún acto de impulso. El efecto es el sobreseimiento con costas a cargo del querellante, y el desistimiento favorece a todos los partícipes (art. 270).",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuánto tiempo sin instar el procedimiento produce el desistimiento tácito en CABA?",
+     "respuesta": "Treinta días (art. 269, inc. 1°, CPPCABA)."
+    },
+    {
+     "pregunta": "¿Rige para la querella que continúa una acción pública?",
+     "respuesta": "Sí: el art. 11 la somete a las formalidades de la acción privada."
+    },
+    {
+     "pregunta": "¿Qué efectos tiene según el art. 270?",
+     "respuesta": "Sobreseimiento con costas al querellante; favorece a todos los partícipes."
+    }
+   ],
+   "fuente": "CPPCABA (Ley 2.303), arts. 269 y 270; Cámara de Apelaciones en lo Penal, Contravencional y de Faltas de la Ciudad, Sala II, \"Barsky, Silvia Graciela e Inglese, José Luis\", causa 14943-00-CC-2013, 07/07/2014",
+   "autor": "",
+   "enlace": "https://juristeca.jusbaires.gob.ar/fallos/23314.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "querella",
+    "desistimiento",
+    "CABA"
+   ],
+   "vinculos": [
+    "der-caba-querella-autonoma",
+    "der-caba-dias-habiles",
+    "der-caba-restrictivo"
+   ]
+  },
+  {
+   "id": "der-caba-dias-habiles",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal CABA",
+   "titulo": "CABA: los 30 días se cuentan hábiles",
+   "texto": "Según el art. 75 del Código Procesal Penal de la Ciudad, en los términos se computan únicamente los días hábiles y los que se habiliten, y según el art. 74 los plazos corren desde el día hábil siguiente a la notificación. Para el desistimiento tácito, la Sala I sostuvo que se trata de un plazo de caducidad de 30 días hábiles (\"S., G. J.\", 2023), contado desde la notificación de la providencia que ordenó seguir bajo las formas de la acción privada. Cada acto de impulso posterior reinicia el cómputo. No se registra un precedente de la Cámara que lo compute en días corridos.",
+   "preguntas": [
+    {
+     "pregunta": "¿En qué días se computa el plazo del art. 269, inc. 1°, CPPCABA?",
+     "respuesta": "En días hábiles (art. 75; Sala I, \"S., G. J.\", 2023)."
+    },
+    {
+     "pregunta": "¿Desde cuándo corren los plazos según el art. 74 CPPCABA?",
+     "respuesta": "Desde el día hábil siguiente a la notificación."
+    }
+   ],
+   "fuente": "CPPCABA (Ley 2.303), arts. 74 y 75; Cámara de Casación y Apelaciones PPJCyF de la Ciudad, Sala I, \"S., G. J.\", causa 46564-2022-1, 12/09/2023",
+   "autor": "",
+   "enlace": "https://juristeca.jusbaires.gob.ar/fallos/53125.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "plazos",
+    "desistimiento",
+    "CABA"
+   ],
+   "vinculos": [
+    "der-caba-desistimiento-tacito"
+   ]
+  },
+  {
+   "id": "der-caba-restrictivo",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal CABA",
+   "titulo": "CABA: el desistimiento tácito se interpreta en forma restrictiva",
+   "texto": "Para la Sala IV de la Cámara de la Ciudad, igual que la caducidad de instancia, el desistimiento tácito es un modo anormal de terminación del proceso fundado en la presunción de abandono. Por eso su interpretación es restrictiva y no procede en caso de duda razonable. En \"P., F.\" (2026) revocó la declaración porque la querella venía presentando notas en el expediente electrónico y el expediente estaba permanentemente en despacho, lo que le impedía impulsar. En sentido contrario, la Sala III lo confirmó cuando la querella no diligenció en término la cédula dirigida al imputado (\"B., W. G.\", 2023).",
+   "preguntas": [
+    {
+     "pregunta": "¿Cómo se interpreta el desistimiento tácito según la Sala IV?",
+     "respuesta": "En forma restrictiva: es un modo anormal de terminación y no procede ante duda razonable."
+    },
+    {
+     "pregunta": "¿Qué circunstancia excluyó el abandono en \"P., F.\"?",
+     "respuesta": "La actividad de la querella en el expediente y el expediente permanentemente en despacho."
+    }
+   ],
+   "fuente": "Cámara de Casación y Apelaciones PPJCyF de la Ciudad, Sala IV, \"P., F.\", causa 91616-2024-1, 26/02/2026",
+   "autor": "",
+   "enlace": "https://juristeca.jusbaires.gob.ar/fallos/61911.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "desistimiento",
+    "querella",
+    "CABA"
+   ],
+   "vinculos": [
+    "der-caba-desistimiento-tacito"
+   ]
+  },
+  {
+   "id": "der-caba-acusacion-formalizada",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal CABA",
+   "titulo": "CABA: no se intima a acusar a quien ya acusó",
+   "texto": "En \"A. G., G. A.\" (2026), la Sala IV de la Cámara de la Ciudad revocó un desistimiento tácito y el sobreseimiento consiguiente. Tras el archivo fiscal, la querella había tomado a su exclusivo cargo el impulso de la acción (art. 11 CPPCABA), y el juzgado la intimó a adecuar su presentación al art. 267, que regula la querella de acción privada. La Sala sostuvo que intimar a delinear una acusación que ya había sido formalizada careció de sustento legal y fue sobreabundante, por lo que no podía fundar el desistimiento.",
+   "preguntas": [
+    {
+     "pregunta": "¿Puede intimarse a la querella autónoma a adecuarse al art. 267 si ya formalizó la acusación?",
+     "respuesta": "No: según la Sala IV, esa intimación carece de sustento legal."
+    }
+   ],
+   "fuente": "Cámara de Casación y Apelaciones PPJCyF de la Ciudad, Sala IV, \"A. G., G. A.\", causa 22592-2024-1, 10/02/2026",
+   "autor": "",
+   "enlace": "https://juristeca.jusbaires.gob.ar/fallos/61783.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "querella",
+    "desistimiento",
+    "CABA"
+   ],
+   "vinculos": [
+    "der-caba-desistimiento-tacito"
+   ]
+  },
+  {
+   "id": "der-caba-abandono-conjunta",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal CABA",
+   "titulo": "CABA: abandono de la querella que actúa con la Fiscalía",
+   "texto": "Mientras el Ministerio Público Fiscal ejerce la acción, no rige el plazo de treinta días del desistimiento tácito. Para la querella que actúa junto a la Fiscalía, el art. 15 del Código Procesal Penal de la Ciudad prevé el abandono cuando, sin justa causa, no concurre a prestar declaración testimonial o a un medio de prueba que requiera su presencia, o a la audiencia de debate, se aleja de ella o no formula conclusiones. La justa causa debe acreditarse antes de la audiencia o diligencia, salvo imposibilidad absoluta. El abandono de la acción penal importa el de la acción civil promovida en sede penal.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué supuestos de abandono prevé el art. 15 CPPCABA?",
+     "respuesta": "No concurrir sin justa causa a declarar o a una prueba que requiera su presencia, o al debate, alejarse de él o no formular conclusiones."
+    },
+    {
+     "pregunta": "¿El abandono de la acción penal arrastra la acción civil?",
+     "respuesta": "Sí, la promovida en sede penal, sin perjuicio de reclamarla en la sede pertinente."
+    }
+   ],
+   "fuente": "CPPCABA (Ley 2.303), art. 15",
+   "autor": "",
+   "enlace": "https://juristeca.jusbaires.gob.ar/compilacion-normativa-juristeca/ley-2303/",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "querella",
+    "abandono",
+    "CABA"
+   ],
+   "vinculos": [
+    "der-caba-desistimiento-tacito"
+   ]
+  },
+  {
+   "id": "der-animal-ley-2786",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "Ley 2.786 (1891): la primera ley penal contra el maltrato animal",
+   "texto": "La Ley 2.786, promulgada el 3 de agosto de 1891, declaró actos punibles los malos tratamientos ejercitados con los animales, con multa de dos a cinco pesos o, en su defecto, arresto, computándose dos pesos por día. Encargaba a la policía de la Capital y de los Territorios Nacionales cooperar con la Sociedad Argentina Protectora de los Animales, destinaba las multas a las sociedades de beneficencia y ordenaba a las municipalidades dictar ordenanzas conformes. Según Corti, fue la primera ley penal de la región sobre maltrato animal y el antecedente necesario de la Ley 14.346, sancionada en 1954.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué pena fijaba la Ley 2.786 para los malos tratamientos a animales?",
+     "respuesta": "Multa de dos a cinco pesos o, en su defecto, arresto."
+    },
+    {
+     "pregunta": "¿Qué ley vigente tiene como antecedente a la Ley 2.786?",
+     "respuesta": "La Ley 14.346 de 1954."
+    }
+   ],
+   "fuente": "Corti, G. L., \"El proteccionismo rioplatense del siglo XIX a partir del caso de la Sociedad Argentina Protectora de Animales (1879-1898)\", Revista Latinoamericana de Estudios Críticos Animales, año VII, vol. II, 2020",
+   "autor": "Gonzalo Luis Corti",
+   "enlace": "https://revistaleca.org/index.php/leca/article/view/174",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "maltrato animal",
+    "historia del derecho",
+    "Ley 14.346"
+   ],
+   "vinculos": [
+    "der-animal-ley-albarracin",
+    "der-animal-sapa"
+   ]
+  },
+  {
+   "id": "der-animal-ley-albarracin",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "¿Ley Sarmiento o Ley Albarracín?",
+   "texto": "La Ley 14.346 suele llamarse \"Ley Sarmiento\". Corti sostiene que el nombre encierra errores historiográficos: Sarmiento murió en 1888, no pudo influir en los legisladores de 1954, y la Ley 2.786 de 1891 se sancionó por las gestiones de Ignacio Lucas Albarracín, sobre un texto que poco tenía que ver con el de la comisión de Sarmiento. Por eso propone llamar a la Ley 2.786 \"Ley Albarracín\". El autor recuerda además que el Día del Animal, el 29 de abril, fue una fecha elegida en vida por Albarracín, que luego murió casualmente un 29 de abril.",
+   "preguntas": [
+    {
+     "pregunta": "¿Por qué Corti objeta el nombre \"Ley Sarmiento\"?",
+     "respuesta": "Sarmiento murió en 1888 y la Ley 2.786 se logró por las gestiones de Albarracín, con otro texto."
+    },
+    {
+     "pregunta": "¿Quién eligió el 29 de abril como Día del Animal, según Corti?",
+     "respuesta": "Ignacio Lucas Albarracín, en vida."
+    }
+   ],
+   "fuente": "Corti, G. L., \"El proteccionismo rioplatense del siglo XIX a partir del caso de la Sociedad Argentina Protectora de Animales (1879-1898)\", Revista Latinoamericana de Estudios Críticos Animales, año VII, vol. II, 2020",
+   "autor": "Gonzalo Luis Corti",
+   "enlace": "https://revistaleca.org/index.php/leca/article/view/174",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "maltrato animal",
+    "historia del derecho"
+   ],
+   "vinculos": [
+    "der-animal-ley-2786",
+    "der-animal-sapa"
+   ]
+  },
+  {
+   "id": "der-animal-sapa",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "La Sociedad Argentina Protectora de los Animales",
+   "texto": "Según Corti, la Sociedad Argentina Protectora de los Animales (SAPA) empezó a formarse en 1879 y obtuvo la personería jurídica por decreto presidencial el 11 de abril de 1882. Su precedencia regional es discutible: en Rosario ya existía desde 1871 una sociedad con iguales fines, sin constitución formal hasta 1886. Sarmiento la presidió desde 1882 hasta 1885 y consiguió que la Policía de la Capital atendiera las indicaciones de sus miembros. Lo sucedió Albarracín, que la presidió hasta su muerte en 1926. Su proteccionismo, de ideario anglófilo, no abandonaba el antropocentrismo de la época.",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuándo obtuvo la SAPA su personería jurídica?",
+     "respuesta": "El 11 de abril de 1882, por decreto presidencial."
+    },
+    {
+     "pregunta": "¿Quién presidió la SAPA entre 1882 y 1885?",
+     "respuesta": "Domingo Faustino Sarmiento."
+    }
+   ],
+   "fuente": "Corti, G. L., \"El proteccionismo rioplatense del siglo XIX a partir del caso de la Sociedad Argentina Protectora de Animales (1879-1898)\", Revista Latinoamericana de Estudios Críticos Animales, año VII, vol. II, 2020",
+   "autor": "Gonzalo Luis Corti",
+   "enlace": "https://revistaleca.org/index.php/leca/article/view/174",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "protección animal",
+    "historia del derecho"
+   ],
+   "vinculos": [
+    "der-animal-ley-2786",
+    "der-animal-ley-albarracin"
+   ]
+  },
+  {
+   "id": "der-embargo-fundamentacion",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal",
+   "titulo": "El monto del embargo debe estar fundado",
+   "texto": "La Sala II de la Cámara Criminal y Correccional Federal recordó que el embargo busca asegurar, al dictarse el procesamiento, que si recae condena el imputado pueda afrontar la pena pecuniaria y las costas. En \"Radice\" (2022) anuló el embargo y la inhibición porque el juez fijó la suma sin explicar de qué monto partía ni cómo llegaba a ella, lo que viola la exigencia de fundamentación del art. 123 CPPN, y ordenó un nuevo pronunciamiento. Fijar un monto sin razones es tan revisable como cualquier otra decisión infundada.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué asegura el embargo según la CCCFed en \"Radice\"?",
+     "respuesta": "Que, si recae condena, el imputado pueda afrontar la pena pecuniaria y las costas."
+    },
+    {
+     "pregunta": "¿Por qué se anuló el embargo en \"Radice\"?",
+     "respuesta": "Por falta de fundamentación del monto (art. 123 CPPN)."
+    }
+   ],
+   "fuente": "CCCFed, Sala II, \"Radice, Jorge C. y otra s/ procesamiento y embargo\", CFP 1376/2004/55/CA27, 03/03/2022",
+   "autor": "",
+   "enlace": "https://www.mpf.gob.ar/dgradb/files/2023/09/cccf-sala-2-radice-su-procesamiento-y-embargo-acosta.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "embargo",
+    "fundamentación"
+   ],
+   "vinculos": [
+    "der-embargo-rubros",
+    "der-inhibicion-limites"
+   ]
+  },
+  {
+   "id": "der-procesamiento-probabilidad",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal",
+   "titulo": "El procesamiento es solo un juicio de probabilidad",
+   "texto": "La Sala I de la Cámara Federal de Casación Penal, en \"Sepúlveda Palacios\" (2026), hizo lugar al recurso fiscal y ordenó estar al procesamiento de primera instancia. El voto del juez Petrone sostuvo que el auto de procesamiento representa solo un juicio de probabilidad sobre la materialidad de los hechos y la responsabilidad de sus intervinientes, y que la calificación legal es provisoria, porque es en el debate oral y público donde debe dilucidarse la que en definitiva corresponda. El juez Ledesma agregó que el juicio oral es el ámbito más adecuado para el esclarecimiento integral de los hechos.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué tipo de juicio supone el auto de procesamiento según \"Sepúlveda Palacios\"?",
+     "respuesta": "Un juicio de probabilidad."
+    },
+    {
+     "pregunta": "¿Dónde se define en forma definitiva la calificación legal?",
+     "respuesta": "En el debate oral y público."
+    }
+   ],
+   "fuente": "CFCP, Sala I, \"Sepúlveda Palacios, Pedro José y otros s/ recurso de casación\", FGR 2155/2014/20/CFC1, reg. 722/26, 30/06/2026",
+   "autor": "",
+   "enlace": "https://www.pensamientopenal.com.ar/system/files/Documento_Editado3669.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "procesamiento",
+    "estándar probatorio"
+   ],
+   "vinculos": [
+    "der-sobreseimiento-procesamiento"
+   ]
+  },
+  {
+   "id": "der-reparacion-abreviado",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Reparación a la víctima sin actor civil (juicio abreviado)",
+   "texto": "En \"Cruz Nina\" (2016), la Sala I de la Cámara Federal de Casación Penal revocó la decisión de un tribunal oral que había condicionado la reparación del daño a que las víctimas se constituyeran como actoras civiles, y dispuso el pago acordado en el juicio abreviado. El juez Hornos calificó de arbitraria esa exigencia, por carecer de fundamentación y no refutar el acuerdo de las partes. El juez Figueroa señaló que el art. 29, inc. 2, del Código Penal faculta al juez a ordenar una indemnización, sin exigir que el damnificado sea actor civil. En la misma línea, la Sala II homologó un acuerdo reparatorio en \"Quiroga\" (2017).",
+   "preguntas": [
+    {
+     "pregunta": "¿Exige el art. 29, inc. 2, CP que la víctima sea actora civil para ordenar una indemnización?",
+     "respuesta": "No, según la CFCP en \"Cruz Nina\"."
+    },
+    {
+     "pregunta": "¿Qué calificó de arbitrario el juez Hornos?",
+     "respuesta": "Condicionar la reparación a la constitución en actor civil, contra el acuerdo de las partes."
+    }
+   ],
+   "fuente": "CFCP, Sala I, \"Cruz Nina, Julio César; Huarina Chambi, Silva s/ trata de personas\", CFP 2471/2012/TO1/CFC1, reg. 2662/16.1, 30/12/2016",
+   "autor": "",
+   "enlace": "https://www.mpf.gob.ar/protex/files/2022/06/Cruz_Nina-Casación_avala_la_reparación_ec_víctimas_trata.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "reparación",
+    "art. 29 CP",
+    "víctima"
+   ],
+   "vinculos": [
+    "der-reparacion-fiscal",
+    "der-restitucion-oficio"
+   ]
+  },
+  {
+   "id": "der-reparacion-fiscal",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Reparación a pedido del fiscal",
+   "texto": "En \"Heredia\" (2022), la Sala II de la Cámara Federal de Casación Penal anuló la decisión que había rechazado una reparación económica para la víctima pedida por el Ministerio Público Fiscal, y reenvió para que se dispusiera (arts. 23, 29 y 30 del Código Penal y 28 de la Ley 26.364). El voto del juez Mahiques sostuvo que el art. 29 del Código Penal no exige la calidad de particular damnificado para formular ese pedido, y que con él no se buscaba sustituir la acción civil de la víctima sino imponer un resarcimiento económico.",
+   "preguntas": [
+    {
+     "pregunta": "¿Exige el art. 29 CP ser particular damnificado para pedir la reparación?",
+     "respuesta": "No, según el voto del juez Mahiques en \"Heredia\"."
+    },
+    {
+     "pregunta": "¿El pedido fiscal de reparación sustituye la acción civil?",
+     "respuesta": "No: busca imponer un resarcimiento económico, no reemplazar esa acción."
+    }
+   ],
+   "fuente": "CFCP, Sala II, \"Heredia, Orlando y otros s/ recurso de casación\", FRO 5102/2014/TO2/10/CFC4, reg. 1064/22, 25/08/2022",
+   "autor": "",
+   "enlace": "https://www.mpf.gob.ar/protex/files/2023/09/heredia-cfcp-sala-ii-2023.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "reparación",
+    "art. 29 CP",
+    "Ministerio Público Fiscal"
+   ],
+   "vinculos": [
+    "der-reparacion-abreviado"
+   ]
+  },
+  {
+   "id": "der-restitucion-oficio",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Restitución del art. 29 CP aun sin acción civil",
+   "texto": "El art. 403 del Código Procesal Penal de la Nación dispone que la sentencia resuelve la restitución, la indemnización y su forma de pago cuando la acción civil fue ejercida, pero agrega que podrá ordenarse la restitución aunque la acción no hubiese sido intentada. En esa línea, la Sala IV de la Cámara Federal de Casación Penal, en \"Liporace y Yoma\" (2016), ordenó una restitución por equivalente en dinero a pedido fiscal. Según la transcripción de la Guía del MPF, sostuvo que la restitución es accesoria de la condena, puede disponerse aun de oficio y no presupone ser particular damnificado ni haber ejercido la acción civil.",
+   "preguntas": [
+    {
+     "pregunta": "¿Puede ordenarse la restitución si no se ejerció la acción civil?",
+     "respuesta": "Sí: el art. 403 in fine CPPN lo permite."
+    },
+    {
+     "pregunta": "¿Puede el juez disponer la restitución de oficio según \"Liporace y Yoma\"?",
+     "respuesta": "Sí: es una medida accesoria de la condena."
+    }
+   ],
+   "fuente": "CPPN, art. 403; CFCP, Sala IV, \"Liporace, Carlos Alberto y Yoma, Guillermo Luis s/ recurso de casación\", CFP 9753/2004/TO1/2/CFC2, reg. 300/16.4, 18/03/2016 (cita tomada de la Guía del MPF DGRADB, 2018, nota 58)",
+   "autor": "",
+   "enlace": "https://www.fiscales.gob.ar/wp-content/uploads/2016/04/Fallo-de-la-Sala-IV-de-la-Cámara-de-Casación-Penal.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "restitución",
+    "art. 29 CP"
+   ],
+   "vinculos": [
+    "der-restitucion-adverso",
+    "der-restitucion-indemnizacion"
+   ]
+  },
+  {
+   "id": "der-restitucion-adverso",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Restitución: el precedente en contra",
+   "texto": "En \"Comesaña\" (2011), la Sala I de la entonces Cámara Nacional de Casación Penal rechazó el decomiso (art. 23 CP) y la restitución del dinero secuestrado (art. 29, inc. 1, CP) porque no podía establecerse el destino final del dinero de la víctima y, a falta de acción civil, la reparación del daño no había sido materia de discusión en el proceso. El precedente muestra que la restitución sin actor civil requiere que el objeto y su valor se hayan planteado y probado en el proceso: conviene introducirlos desde el requerimiento y sostenerlos en el alegato.",
+   "preguntas": [
+    {
+     "pregunta": "¿Por qué se rechazó la restitución en \"Comesaña\"?",
+     "respuesta": "No se pudo establecer el destino del dinero y la reparación no se discutió en el proceso, a falta de acción civil."
+    },
+    {
+     "pregunta": "¿Qué enseña el precedente para pedir la restitución sin actor civil?",
+     "respuesta": "Plantear el objeto y su valor en el proceso, desde el requerimiento hasta el alegato."
+    }
+   ],
+   "fuente": "CNCP, Sala I, \"Comesaña, Graciela Susana s/ recurso de casación\", causa 11578, reg. 17477.1, 23/03/2011 (sumario del Boletín de Jurisprudencia)",
+   "autor": "",
+   "enlace": "https://www.pensamientopenal.com.ar/system/files/2014/12/Fallos32811.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "restitución",
+    "decomiso",
+    "art. 29 CP"
+   ],
+   "vinculos": [
+    "der-restitucion-oficio"
+   ]
+  },
+  {
+   "id": "der-restitucion-indemnizacion",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Restitución e indemnización no son lo mismo",
+   "texto": "La Guía de Medidas Cautelares para el Recupero de Activos del Ministerio Público Fiscal (2018) recoge el criterio de la Sala IV de la Cámara Federal de Casación Penal en \"Cossio\" (2010): la restitución hace cesar los efectos del delito, devolviendo la cosa o su equivalente, mientras que la indemnización apunta a la satisfacción completa del daño causado. La distinción importa porque el art. 403 CPPN permite ordenar la restitución aunque no se haya ejercido la acción civil, mientras que la indemnización, en principio, se vincula con esa acción.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué hace la restitución, según \"Cossio\"?",
+     "respuesta": "Hace cesar los efectos del delito."
+    },
+    {
+     "pregunta": "¿A qué apunta la indemnización?",
+     "respuesta": "A la satisfacción completa del daño causado."
+    }
+   ],
+   "fuente": "MPF, DGRADB, Guía de Medidas Cautelares para el Recupero de Activos, 2018, nota 59 (CFCP, Sala IV, \"Cossio\", 18/08/2010)",
+   "autor": "",
+   "enlace": "https://www.mpf.gob.ar/dgradb/files/2018/03/Gui%CC%81a-de-Medidas-Cautelares-para-el-Recupero-de-Activos.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "restitución",
+    "indemnización",
+    "art. 29 CP"
+   ],
+   "vinculos": [
+    "der-restitucion-oficio"
+   ]
+  },
+  {
+   "id": "der-inhibicion-limites",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal",
+   "titulo": "La inhibición no reemplaza la investigación patrimonial",
+   "texto": "El art. 518 CPPN prevé la inhibición cuando el imputado no tiene bienes o lo embargado no alcanza. La Guía de Medidas Cautelares del Ministerio Público Fiscal advierte que la inhibición limita sus efectos al ámbito material y territorial del registro donde se anota, y que, usada como remedio ante la falta de investigación patrimonial, no permite llegar al juicio con bienes concretos identificados. La consecuencia práctica es pedir, además de la inhibición, el embargo sobre bienes individualizados, como un automotor o un inmueble.",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuál es el límite de la inhibición según la Guía del MPF?",
+     "respuesta": "Sus efectos se limitan al ámbito material y territorial del registro donde se anota."
+    },
+    {
+     "pregunta": "¿Qué conviene pedir además de la inhibición?",
+     "respuesta": "El embargo sobre bienes concretos identificados."
+    }
+   ],
+   "fuente": "MPF, DGRADB, Guía de Medidas Cautelares para el Recupero de Activos, 2018, pp. 9-10",
+   "autor": "",
+   "enlace": "https://www.mpf.gob.ar/dgradb/files/2018/03/Gui%CC%81a-de-Medidas-Cautelares-para-el-Recupero-de-Activos.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "inhibición",
+    "embargo",
+    "recupero de activos"
+   ],
+   "vinculos": [
+    "der-embargo-rubros",
+    "der-embargo-fundamentacion"
+   ]
+  },
+  {
+   "id": "der-retencion-titulo",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Retención indebida: qué es el título",
+   "texto": "En \"Cesario\" (2015), la Sala IV de la Cámara Federal de Casación Penal descartó la retención indebida y absolvió. El voto del juez Hornos sostuvo que es presupuesto del delito la omisión de restituir un bien impuesta al autor por un título que lo obligaba a entregar o devolver, y que el título es la razón jurídica por la que se le entregó el bien y por la cual debe devolverlo. En el caso, una bicicleta dada en comodato, la obligación de devolver podía sustituirse por el pago de una suma de dinero, lo que excluía el tipo.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué es el \"título\" en la retención indebida según \"Cesario\"?",
+     "respuesta": "La razón jurídica por la que se entregó el bien y por la cual debe devolverse."
+    },
+    {
+     "pregunta": "¿Por qué se absolvió en \"Cesario\"?",
+     "respuesta": "Porque la obligación de devolver podía sustituirse por el pago de dinero."
+    }
+   ],
+   "fuente": "CFCP, Sala IV, \"Cesario, Franco Leonardo s/ recurso de casación\", CCC 34950/2011/TO1/CFC1, reg. 1470/15, 17/07/2015",
+   "autor": "",
+   "enlace": "https://repositorio.mpd.gov.ar/documentos/Cesario,%20Franco%20Leonardo.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "retención indebida",
+    "defraudación"
+   ],
+   "vinculos": [
+    "der-retencion-requisitos",
+    "der-retencion-tenencia-consentida"
+   ]
+  },
+  {
+   "id": "der-retencion-tenencia-consentida",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Retención indebida frente al hurto",
+   "texto": "El Tribunal Superior de Justicia de Córdoba, en \"Miranda\" (2013), explicó que en la retención indebida el autor tiene un poder de hecho legítimamente adquirido sobre la cosa: no la tiene contra la voluntad del titular, sino por un acto jurídico consensuado con él. El propietario entregó la tenencia libre y voluntariamente, sin error, dolo ni violencia, confiando en el negocio jurídico, y el tenedor no restituye lo que debía devolver. Eso la distingue del hurto. La jueza Tarditti agregó que la intimación es necesaria cuando la restitución no se realiza a su debido tiempo.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué distingue la retención indebida del hurto?",
+     "respuesta": "En la retención el autor tiene la cosa legítimamente, por un acto consensuado con el titular."
+    },
+    {
+     "pregunta": "¿Cuándo es necesaria la intimación según el voto de Tarditti?",
+     "respuesta": "Cuando la restitución no se realiza a su debido tiempo."
+    }
+   ],
+   "fuente": "TSJ Córdoba, Sala Penal, \"Miranda, Juan Carlos p.s.a. retención indebida, etc. - Recurso de Casación\", Expte. M 87/2012, Sentencia N° 133, 30/05/2013",
+   "autor": "",
+   "enlace": "https://www.pensamientopenal.com.ar/system/files/2014/12/Fallos36790.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "retención indebida",
+    "hurto"
+   ],
+   "vinculos": [
+    "der-retencion-titulo",
+    "der-retencion-carta-rechazada"
+   ]
+  },
+  {
+   "id": "der-retencion-carta-rechazada",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Intimación eficaz aunque la carta documento vuelva rechazada",
+   "texto": "En \"Lange\" (2012), el Tribunal Superior de Justicia de Córdoba confirmó una condena por retención indebida de andamios alquilados. Las cartas documento de intimación habían vuelto al remitente con las constancias \"cerrado\" y \"rechazado\", pero el tribunal de juicio consideró, con criterio que el Superior Tribunal convalidó, que el sentido común y la experiencia indicaban que el imputado fue debidamente notificado y supo de qué se trataba. Además, no restituyó a su debido tiempo ni lo hizo después. El rechazo de la carta por el destinatario no neutraliza la intimación.",
+   "preguntas": [
+    {
+     "pregunta": "¿Las constancias \"cerrado\" o \"rechazado\" invalidan la intimación según \"Lange\"?",
+     "respuesta": "No: se tuvo al imputado por debidamente notificado según el sentido común y la experiencia."
+    }
+   ],
+   "fuente": "TSJ Córdoba, Sala Penal, \"Lange, Guillermo Aníbal p.s.a. administración fraudulenta, etc. - Recurso de Casación\", Expte. L 62/11, Sentencia N° 195, 01/08/2012",
+   "autor": "",
+   "enlace": "https://www.pensamientopenal.com.ar/system/files/2014/12/Fallos34732.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "retención indebida",
+    "intimación"
+   ],
+   "vinculos": [
+    "der-retencion-intimacion",
+    "der-retencion-tenencia-consentida"
+   ]
+  },
+  {
+   "id": "der-cppn-querellante-actor-civil",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal",
+   "titulo": "Querellante y actor civil en el CPPN",
+   "texto": "En el Código Procesal Penal de la Nación, el querellante puede impulsar el proceso, proporcionar elementos de convicción, argumentar sobre ellos y recurrir (art. 82). La constitución como actor civil puede hacerse hasta la clausura de la instrucción (art. 90), y la demanda debe presentarse dentro de los tres días de notificada la vista del art. 346 (art. 93). Son roles distintos: el querellante persigue la acción penal; el actor civil, la reparación. Sin embargo, la restitución puede ordenarse aunque no se haya ejercido la acción civil (art. 403).",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué facultades da el art. 82 CPPN al querellante?",
+     "respuesta": "Impulsar el proceso, proporcionar elementos de convicción, argumentar sobre ellos y recurrir."
+    },
+    {
+     "pregunta": "¿Hasta cuándo puede constituirse el actor civil (art. 90 CPPN)?",
+     "respuesta": "Hasta la clausura de la instrucción."
+    }
+   ],
+   "fuente": "Código Procesal Penal de la Nación (ley 23.984), arts. 82, 90, 93 y 403",
+   "autor": "",
+   "enlace": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/383/texact.htm",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "querella",
+    "actor civil"
+   ],
+   "vinculos": [
+    "der-restitucion-oficio",
+    "der-santillan"
+   ]
+  },
+  {
+   "id": "der-migraciones-condena",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Condena penal y residencia del extranjero",
+   "texto": "El art. 62, inc. b, de la Ley de Migraciones 25.871, según el Decreto 366/2025, dispone que la Dirección Nacional de Migraciones cancela la residencia y ordena la expulsión de quien haya sido condenado, en la Argentina o en el exterior, por delito doloso que merezca pena privativa de libertad, cualquiera sea la modalidad de cumplimiento. La dispensa es excepcional, por razones humanitarias o de reunificación familiar, con acreditación fehaciente. Es una competencia administrativa de la Dirección Nacional de Migraciones, no del juez penal, pero conviene tenerla en cuenta al evaluar un acuerdo o una condena.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué condena habilita la cancelación de la residencia según el art. 62, inc. b, Ley 25.871?",
+     "respuesta": "Por delito doloso que merezca pena privativa de libertad, cualquiera sea la modalidad de cumplimiento."
+    },
+    {
+     "pregunta": "¿Quién cancela la residencia?",
+     "respuesta": "La Dirección Nacional de Migraciones, no el juez penal."
+    }
+   ],
+   "fuente": "Ley 25.871 de Migraciones, art. 62, inc. b (texto según Decreto 366/2025)",
+   "autor": "",
+   "enlace": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/90000-94999/92016/texact.htm",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "migraciones",
+    "consecuencias de la condena"
+   ],
+   "vinculos": []
+  },
+  {
+   "id": "der-conciliacion-bustos",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Conciliación (art. 59, inc. 6, CP): el voto de Sarrabayrouse",
+   "texto": "En \"Bustos\" (2018), la Sala II de la Cámara Nacional de Casación en lo Criminal y Correccional trató la conciliación como causal de extinción de la acción penal del art. 59, inc. 6, del Código Penal. El juez Sarrabayrouse sostuvo que ese instituto se encuentra vigente y debe ser aplicado, y que la mera oposición de la fiscalía es insuficiente para rechazar un acuerdo de conciliación. El juez Días votó en contra de su aplicación mientras no rija el nuevo código procesal. Por mayoría, la Sala revocó el sobreseimiento en el caso, ante la oposición fundada del fiscal.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué sostuvo Sarrabayrouse sobre la conciliación del art. 59, inc. 6, CP?",
+     "respuesta": "Que está vigente y debe aplicarse; la mera oposición fiscal no alcanza para rechazarla."
+    },
+    {
+     "pregunta": "¿Qué resolvió la Sala en \"Bustos\"?",
+     "respuesta": "Por mayoría, revocó el sobreseimiento."
+    }
+   ],
+   "fuente": "CNCCC, Sala II, \"Bustos, Roque s/ reparación integral del perjuicio\", CCC 3559/2016/TO1/CNC1, reg. 1024/2018, 29/08/2018",
+   "autor": "",
+   "enlace": "https://www.pensamientopenal.com.ar/system/files/2018/10/fallos47091.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "conciliación",
+    "extinción de la acción"
+   ],
+   "vinculos": [
+    "der-prescripcion-previa"
+   ]
+  },
+  {
+   "id": "der-delito-continuado-previsional",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Cobros previsionales indebidos: un delito continuado",
+   "texto": "La Sala II de la Cámara Federal de La Plata (2010) revisó un procesamiento por defraudación a la administración pública (art. 174, inc. 5, CP) por 82 cobros del haber de un jubilado ya fallecido, que el juez había tratado como 82 hechos en concurso real. Siguiendo el voto del juez Schiffrin, la Sala modificó la calificación: los distintos actos de percepción indebida constituyen un solo delito continuado de defraudación, en concurso ideal con la falsedad ideológica en documento público. El delito continuado supone un único propósito ilícito que afecta un mismo bien jurídico mediante acciones homogéneas, cada una de las cuales completaría por sí la figura.",
+   "preguntas": [
+    {
+     "pregunta": "¿Cómo calificó la Cámara los 82 cobros del haber de un fallecido?",
+     "respuesta": "Como un solo delito continuado de defraudación, no como 82 hechos en concurso real."
+    },
+    {
+     "pregunta": "¿Qué supone el delito continuado?",
+     "respuesta": "Un único propósito ilícito que afecta un mismo bien jurídico mediante acciones homogéneas repetidas."
+    }
+   ],
+   "fuente": "Cám. Fed. La Plata, Sala II, \"M., R. F. s/ defraudación a la administración pública\", expte. 5567, 20/04/2010",
+   "autor": "",
+   "enlace": "https://www.pensamientopenal.com.ar/fallos/31840-defraudacion-administracion-publica-concurso-ideal-uso-documentacion-publica",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "delito continuado",
+    "defraudación",
+    "administración pública"
+   ],
+   "vinculos": [
+    "der-previsional-prescripcion",
+    "der-administracion-hecho-unico"
+   ]
+  },
+  {
+   "id": "der-previsional-prescripcion",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Beneficio previsional fraudulento: autoría mediata y prescripción",
+   "texto": "Según el sumario del Boletín de la Cámara Federal de Casación Penal, la Sala II en \"Lombardo\" (2011) consideró autora mediata a quien gestionaba jubilaciones para personas sin los requisitos, adulterando documentación para que la ANSES las otorgara: los beneficiarios actuaban sin dolo. La defraudación (arts. 172 y 174, inc. 5, CP) se extendió mientras el ejecutor sin dolo percibió los haberes, porque el dominio del hecho estaba en cabeza de la imputada. Por eso el plazo de prescripción se cuenta desde la última percepción. La disidencia lo contaba desde el otorgamiento de la jubilación.",
+   "preguntas": [
+    {
+     "pregunta": "¿Desde cuándo corre la prescripción según \"Lombardo\"?",
+     "respuesta": "Desde la última percepción del haber indebido."
+    },
+    {
+     "pregunta": "¿Por qué la gestora fue autora mediata?",
+     "respuesta": "Porque los beneficiarios actuaban sin dolo y el dominio del hecho estaba en ella."
+    }
+   ],
+   "fuente": "CNCP (actual CFCP), Sala II, \"Lombardo, María Lourdes s/ recurso de casación\", causa 11687, reg. 17877.2, 04/02/2011 (sumario, Boletín de Jurisprudencia 1er semestre 2011)",
+   "autor": "",
+   "enlace": "https://www.pensamientopenal.com.ar/system/files/2014/12/Fallos32811.pdf",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "prescripción",
+    "autoría mediata",
+    "administración pública"
+   ],
+   "vinculos": [
+    "der-delito-continuado-previsional",
+    "der-administracion-prescripcion"
+   ]
+  },
+  {
+   "id": "der-previsional-silencio",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Cobrar el haber de un fallecido: el silencio y el dolo",
+   "texto": "En un caso de cobro de dos haberes jubilatorios después de la muerte del titular, la Sala II de la Cámara Federal de La Plata (2012) dividió sus votos. El juez Álvarez votó por el sobreseimiento: el fallecimiento era de fácil constatación para la ANSES y del mero silencio no puede deducirse la intención de engañar. La mayoría, con el voto de la jueza Calitri, confirmó el procesamiento por defraudación a la administración pública (art. 174, inc. 5, CP): el imputado cobró el segundo haber un mes después, dio una explicación irrazonable y se negó a devolver lo reclamado, lo que mostraba, prima facie, conocimiento e intención.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué sostuvo la disidencia sobre el silencio?",
+     "respuesta": "Que del mero silencio no puede deducirse la intención de engañar."
+    },
+    {
+     "pregunta": "¿Qué circunstancias valoró la mayoría para confirmar el procesamiento?",
+     "respuesta": "El segundo cobro, la explicación irrazonable y la negativa a devolver."
+    }
+   ],
+   "fuente": "Cám. Fed. La Plata, Sala II, \"L., D. M.\" (art. 174, inc. 5, CP), 2012, con disidencia del juez Álvarez",
+   "autor": "",
+   "enlace": "https://www.pensamientopenal.com.ar/fallos/37038-delitos-contra-administracion-publica-infart174-inc5-cp-cobro-beneficio-previsional",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "defraudación",
+    "administración pública",
+    "dolo"
+   ],
+   "vinculos": [
+    "der-delito-continuado-previsional"
+   ]
+  },
+  {
+   "id": "der-calificacion-no-generica",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal",
+   "titulo": "La calificación del procesamiento no puede ser genérica",
+   "texto": "El art. 308 CPPN exige, bajo pena de nulidad, que el auto de procesamiento contenga la calificación legal del delito con cita de las disposiciones aplicables, exigencia vinculada con el deber de motivación del art. 123. La Sala III de la Cámara Federal de La Plata (2004) declaró la nulidad de un procesamiento por el art. 31, inc. d, de la Ley 22.362, porque esa figura tiene varias modalidades (poner en venta, vender o comercializar) y el juez no indicó cuál aplicaba. Cuando el tipo tiene modalidades múltiples, la calificación debe ser precisa: si no lo es, genera incertidumbre y vulnera el derecho de defensa.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué exige el art. 308 CPPN respecto de la calificación?",
+     "respuesta": "La calificación legal del delito, con cita de las disposiciones aplicables, bajo pena de nulidad."
+    },
+    {
+     "pregunta": "¿Por qué se anuló el procesamiento en el caso?",
+     "respuesta": "Porque no precisó cuál de las modalidades del tipo aplicaba."
+    }
+   ],
+   "fuente": "Cám. Fed. La Plata, Sala III, \"B., N. s/ inf. ley 22.362\", expte. 3162/III, 18/11/2004",
+   "autor": "",
+   "enlace": "https://pensamientopenal.com.ar/fallos/31523-procesamiento-nulidad-art-31-inc-d-ley-22362-calificacion-no-puede-ser-generica-arts",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "procesamiento",
+    "calificación legal",
+    "nulidad"
+   ],
+   "vinculos": [
+    "der-procesamiento-probabilidad",
+    "der-pericia-reproducible"
+   ]
+  },
+  {
+   "id": "der-pericia-reproducible",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal",
+   "titulo": "Pericia sin notificar: la nulidad exige perjuicio",
+   "texto": "El art. 258 CPPN obliga a notificar al imputado y a su defensa antes de iniciar una pericia, bajo sanción de nulidad, para que puedan controlarla o proponer perito. En el mismo fallo de 2004, la Sala III de la Cámara Federal de La Plata rechazó esa nulidad porque la pericia era reproducible: solo si fuera imposible repetirla quedarían frustrados los derechos de la defensa. Además, quien la plantea debe expresar el perjuicio sufrido y el interés que busca subsanar; declararla sin eso sería en beneficio exclusivo de las formas (arts. 168 y 171 CPPN).",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuándo procede la nulidad por pericia no notificada (art. 258 CPPN) según la Cámara?",
+     "respuesta": "Cuando la pericia es irreproducible y hay perjuicio real para la defensa."
+    },
+    {
+     "pregunta": "¿Qué debe expresar quien plantea la nulidad?",
+     "respuesta": "El perjuicio sufrido y el interés que busca subsanar."
+    }
+   ],
+   "fuente": "Cám. Fed. La Plata, Sala III, \"B., N. s/ inf. ley 22.362\", expte. 3162/III, 18/11/2004",
+   "autor": "",
+   "enlace": "https://pensamientopenal.com.ar/fallos/31523-procesamiento-nulidad-art-31-inc-d-ley-22362-calificacion-no-puede-ser-generica-arts",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "pericia",
+    "nulidad"
+   ],
+   "vinculos": [
+    "der-calificacion-no-generica"
+   ]
+  },
+  {
+   "id": "der-estafa-procesal",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Estafa procesal: mentir en la demanda no alcanza",
+   "texto": "La Sala V de la Cámara del Crimen (2016) confirmó la desestimación de una denuncia por estafa procesal contra quienes promovieron una demanda laboral afirmando hechos falsos sobre la relación de trabajo. El voto del juez Pinto sostuvo que una simple mentira es insuficiente para el ardid de la estafa (art. 172 CP). Volcada en una demanda judicial, la mentira puede ser típica solo si se acompaña de pruebas falsas que le den sustento: testigos falsos, documentación adulterada o documentos auténticos obtenidos o retenidos ilegítimamente. Además, las partes no están obligadas a aportar la prueba que favorece a la contraria.",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuándo es típica la mentira en una demanda judicial?",
+     "respuesta": "Cuando se acompaña de pruebas falsas que le dan sustento."
+    },
+    {
+     "pregunta": "¿Basta afirmar hechos falsos en una demanda laboral para la estafa procesal?",
+     "respuesta": "No: la simple mentira no es ardid."
+    }
+   ],
+   "fuente": "CNCrimCorr, Sala V, \"D. L., E. y otro s/ estafa procesal\", CCC 32265/2016/CA1, 09/09/2016",
+   "autor": "",
+   "enlace": "https://pensamientopenal.com.ar/fallos/44333-estafa-procesal-simple-mentira-no-acompanada-pruebas-falsas-atipicidad",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "estafa procesal",
+    "ardid"
+   ],
+   "vinculos": [
+    "der-estafa-simple-mentira"
+   ]
+  },
+  {
+   "id": "der-estafa-riesgo",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Estafa: el negocio riesgoso que sale mal no es ardid",
+   "texto": "La Sala V de la Cámara del Crimen (2021) confirmó el sobreseimiento de quien había recibido dinero para invertirlo en criptomonedas y no devolvió las ganancias prometidas. No encontró ardid para inducir a error, sino una inversión de alto riesgo por su carácter virtual y la falta de regulación. Valoró que el imputado operaba realmente en plataformas de intercambio, que había informado con quién operaba, y que el querellante siguió consiguiendo inversores aun sin creer sus excusas. Su injerencia en las operaciones, y una posible negligencia propia, impedían considerarlo engañado.",
+   "preguntas": [
+    {
+     "pregunta": "¿Por qué no hubo estafa en el caso de las criptomonedas?",
+     "respuesta": "No había ardid sino una inversión de alto riesgo, con participación del propio querellante."
+    },
+    {
+     "pregunta": "¿Qué valor tuvo la conducta del querellante?",
+     "respuesta": "Su injerencia en las operaciones impidió considerarlo engañado."
+    }
+   ],
+   "fuente": "CNCrimCorr, Sala V, \"T., G. s/ sobreseimiento\" (estafa), CCC 27281/2019/CA1, 02/06/2021",
+   "autor": "",
+   "enlace": "https://pensamientopenal.com.ar/fallos/89209-cnacc-estafa-sobreseimiento-inexistencia-ardid-o-engano-actividades-comerciales-riesgo",
+   "vigencia": "2026-11-22",
+   "etiquetas": [
+    "estafa",
+    "ardid",
+    "criptomonedas"
+   ],
+   "vinculos": [
+    "der-estafa-simple-mentira"
+   ]
+  },
+  {
+   "id": "der-competencia-ambiental",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal",
+   "titulo": "Contaminación y competencia federal (Ley 24.051)",
+   "texto": "La Ley 24.051 de residuos peligrosos delimita su aplicación, y con ella la competencia federal del art. 58, a los residuos generados o ubicados en lugares de jurisdicción nacional, destinados al transporte fuera de la provincia o que puedan afectar a las personas o al ambiente más allá de la frontera provincial (art. 1). Para la Corte Suprema, la regla es la competencia ordinaria y la excepción la federal, cuando se verifique una afectación interjurisdiccional. La contaminación de un cauce interno provincial que pertenece a una cuenca hídrica interjurisdiccional, como la Matanza-Riachuelo, puede habilitar el fuero federal (\"Servicio de agua y mantenimiento\", 2020; \"NN\", 2022).",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuál es la regla de competencia en los delitos de la Ley 24.051?",
+     "respuesta": "La competencia ordinaria; la federal es la excepción, si hay afectación interjurisdiccional."
+    },
+    {
+     "pregunta": "¿Puede ser federal la contaminación de un cauce interno provincial?",
+     "respuesta": "Sí, si pertenece a una cuenca hídrica interjurisdiccional."
+    }
+   ],
+   "fuente": "Ley 24.051, arts. 1 y 58; CSJN, \"NN s/ infracción ley 24.051\", CSJ 1551/2019/CS1, 10/02/2022, y \"Servicio de agua y mantenimiento empresa del Estado Provincial s/ infracción ley 24.051\", FRE 2111/2015/CS1, 11/06/2020",
+   "autor": "",
+   "enlace": "https://repositorio.mpd.gov.ar/jspui/bitstream/123456789/3921/1/NN%20%28Causa%20N%c2%b0%201551%29.pdf",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "competencia federal",
+    "ambiente",
+    "residuos peligrosos"
+   ],
+   "vinculos": []
+  },
+  {
+   "id": "der-sobreseimiento-art-361",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal",
+   "titulo": "Sobreseimiento antes del debate (art. 361 CPPN)",
+   "texto": "El art. 361 del Código Procesal Penal de la Nación prevé una vía excepcional para sobreseer durante los actos preliminares del juicio. En \"Vanoli Long Biocca\" (2021), la Sala I de la Cámara Federal de Casación Penal admitió que esa enumeración no es taxativa y que puede sobreseerse por alguna de las causales del art. 336, siempre que no sea necesario el debate y el motivo aparezca evidente a partir de nuevas pruebas. En el caso, la pericia contable producida en la instrucción suplementaria llevó a sobreseer a todos los imputados por inexistencia de delito (art. 336, inc. 3).",
+   "preguntas": [
+    {
+     "pregunta": "¿Puede dictarse sobreseimiento en la etapa preliminar del juicio?",
+     "respuesta": "Sí, por la vía excepcional del art. 361 CPPN."
+    },
+    {
+     "pregunta": "¿Qué exigió la CFCP para sobreseer por las causales del art. 336 en esa etapa?",
+     "respuesta": "Que no sea necesario el debate y que el motivo sea evidente a partir de nuevas pruebas."
+    }
+   ],
+   "fuente": "CFCP, Sala I, \"Vanoli Long Biocca, Alejandro y otros s/ recurso de casación\", CFP 12152/2015/TO1/55/CFC7, reg. 480/21, 13/04/2021",
+   "autor": "",
+   "enlace": "https://www.pensamientopenal.com.ar/fallos/89009-cfcp-sobreseen-cristina-fernandez-kirchner-axel-kicillof-y-ots-causa-dolar-futuro",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "sobreseimiento",
+    "juicio",
+    "nuevas pruebas"
+   ],
+   "vinculos": [
+    "der-sobreseimiento-procesamiento"
+   ]
+  },
+  {
+   "id": "der-casal-duda",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal",
+   "titulo": "Revisión amplia de la condena y absolución por duda",
+   "texto": "En 2024 la Corte Suprema dejó sin efecto la confirmación de una condena por tentativa de fraude a la administración pública (art. 174, inc. 5, CP) por aplicación del precedente \"Casal\" (Fallos 328:3399), que exige una revisión amplia de la sentencia. Al dictar el nuevo pronunciamiento, la Cámara Federal de Casación Penal (juez Borinsky, en forma unipersonal) recordó que la pena solo puede fundarse en la certeza sobre el hecho (Fallos 339:1493) y que, frente a hipótesis contrapuestas, el in dubio pro reo obliga a optar por la más favorable al imputado. Por el estado de duda, absolvió.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué precedente de la Corte exige la revisión amplia de la condena?",
+     "respuesta": "\"Casal\" (Fallos 328:3399)."
+    },
+    {
+     "pregunta": "¿Qué impone el in dubio pro reo ante hipótesis de hecho contrapuestas?",
+     "respuesta": "Optar por la alternativa más favorable al imputado."
+    }
+   ],
+   "fuente": "CFCP (unipersonal, juez Borinsky), \"Cazón y otros s/ audiencia de sustanciación de impugnación\", FSA 3187/2020/11, reg. 39/2024, 12/06/2024",
+   "autor": "",
+   "enlace": "https://pensamientopenal.com.ar/fallos/91470-cfcp-tentativa-estafa-al-solicitar-ife-absolucion-tras-fallo-favorable-csjn",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "duda",
+    "recurso de casación",
+    "CSJN"
+   ],
+   "vinculos": [
+    "der-sobreseimiento-procesamiento"
+   ]
+  },
+  {
+   "id": "der-prescripcion-abuso-irretroactiva",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Abuso sexual infantil: las reformas de la prescripción no son retroactivas",
+   "texto": "La Sala 1 de la Cámara Nacional de Casación en lo Criminal y Correccional sostuvo en una serie de fallos de 2017 y 2018 que las reformas que suspendieron el curso de la prescripción en los delitos contra la integridad sexual de menores no se aplican a hechos anteriores. La prescripción integra el concepto de ley penal, y aplicar retroactivamente una regla más gravosa viola el principio de legalidad (art. 18 CN). Tampoco pueden extenderse a estos casos los criterios de imprescriptibilidad de los crímenes de lesa humanidad, porque se trata de delitos de particulares y no de graves violaciones de derechos humanos cometidas por agentes estatales.",
+   "preguntas": [
+    {
+     "pregunta": "¿Se aplican retroactivamente las reformas que suspendieron la prescripción en abusos sexuales de menores?",
+     "respuesta": "No: aplicar una regla más gravosa a hechos anteriores viola el principio de legalidad."
+    },
+    {
+     "pregunta": "¿Por qué no rige la imprescriptibilidad de lesa humanidad en estos casos?",
+     "respuesta": "Porque son delitos de particulares, no graves violaciones de derechos humanos por agentes estatales."
+    }
+   ],
+   "fuente": "CNCCC, Sala 1, \"M., P. S. s/ abuso sexual\", CCC 37295/2014/CNC1, reg. 1128/2017, 08/11/2017; en igual sentido, reg. 1129/2017 (2017) y reg. 343/2018 (2018)",
+   "autor": "",
+   "enlace": "https://repositorio.mpd.gov.ar/documentos/MPS%20(causa%20N%C2%B0%2037295).pdf",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "prescripción",
+    "legalidad",
+    "integridad sexual"
+   ],
+   "vinculos": [
+    "der-derecho-verdad-funes",
+    "der-prescripcion-previa"
+   ]
+  },
+  {
+   "id": "der-derecho-verdad-funes",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal",
+   "titulo": "Prescripción y derecho a la verdad (\"Funes\")",
+   "texto": "Aunque la acción penal esté prescripta, el juez García sostuvo en la Sala 1 de la Cámara Nacional de Casación en lo Criminal y Correccional (2017) que la clausura de la persecución no extingue el deber del Estado de proveer vías no penales para establecer lo sucedido, según la doctrina de la Corte Suprema en \"Funes\" (14/10/2014). Propuso habilitar una instancia para que quien se presenta como víctima acceda a la determinación de la verdad de los hechos que denuncia, aun frente al obstáculo para el castigo del presunto autor. Ese criterio fue retomado luego por otros tribunales.",
+   "preguntas": [
+    {
+     "pregunta": "¿Extingue la prescripción el deber del Estado de esclarecer los hechos?",
+     "respuesta": "No: subsiste el deber de proveer vías no penales para establecer la verdad (\"Funes\")."
+    },
+    {
+     "pregunta": "¿En qué precedente de la Corte se apoya el derecho a la verdad frente a la prescripción?",
+     "respuesta": "\"Funes, Gustavo Javier y otro\", 14/10/2014."
+    }
+   ],
+   "fuente": "CNCCC, Sala 1, \"M., P. S. s/ abuso sexual\", CCC 37295/2014/CNC1, reg. 1128/2017, 08/11/2017 (voto del juez García)",
+   "autor": "",
+   "enlace": "https://repositorio.mpd.gov.ar/documentos/MPS%20(causa%20N%C2%B0%2037295).pdf",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "derecho a la verdad",
+    "prescripción",
+    "víctima"
+   ],
+   "vinculos": [
+    "der-prescripcion-abuso-irretroactiva",
+    "der-funes-limites"
+   ]
+  },
+  {
+   "id": "der-funes-limites",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal",
+   "titulo": "Derecho a la verdad: cuándo no se aplica \"Funes\"",
+   "texto": "En 2019 la Sala 2 de la Cámara Nacional de Casación en lo Criminal y Correccional confirmó la prescripción en un caso de abuso sexual denunciado décadas después. Sostuvo que el caso no era análogo a \"Funes\" ni a \"Ilarraz\": no se había demostrado una investigación judicial deficiente, ni la intervención de agentes estatales, ni otras imputaciones pendientes. Además, la querella no había planteado expresamente la necesidad de continuar la investigación para determinar lo ocurrido, y la casación solo examina los agravios concretamente planteados (art. 463 CPPN).",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué circunstancias faltaban para aplicar \"Funes\" en el caso?",
+     "respuesta": "Investigación deficiente, intervención de agentes estatales u otras imputaciones pendientes."
+    },
+    {
+     "pregunta": "¿Qué omitió plantear la querella?",
+     "respuesta": "La necesidad de continuar la investigación para determinar la verdad pese a la prescripción."
+    }
+   ],
+   "fuente": "CNCCC, Sala 2, \"M., P. s/ recurso de casación\", CCC 40677/2017/1/CNC1, reg. 39/2019, 01/02/2019",
+   "autor": "",
+   "enlace": "https://pensamientopenal.com.ar/index.php/fallos/47506-abuso-sexual-menores-edad-principio-legalidad-irretroactivvidad-leyes-penales-mas",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "derecho a la verdad",
+    "prescripción",
+    "recurso de casación"
+   ],
+   "vinculos": [
+    "der-derecho-verdad-funes"
+   ]
+  },
+  {
+   "id": "der-falta-de-merito",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso penal",
+   "titulo": "Falta de mérito (art. 309 CPPN)",
+   "texto": "Recibida la indagatoria, el juez tiene diez días para resolver la situación del imputado (art. 306 CPPN). Si no hay elementos para procesar ni para sobreseer, dicta la falta de mérito (art. 309): una decisión intermedia que deja abierta la investigación. Para procesar hace falta probabilidad sobre el hecho y la participación; para sobreseer, certeza sobre la causal invocada. Por eso, mientras queden medidas de prueba pendientes, un pedido de sobreseimiento suele rechazarse por prematuro.",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuándo se dicta la falta de mérito?",
+     "respuesta": "Cuando no hay elementos para procesar ni para sobreseer (art. 309 CPPN)."
+    },
+    {
+     "pregunta": "¿Qué estándar exige el sobreseimiento frente al procesamiento?",
+     "respuesta": "Certeza sobre la causal, frente a la probabilidad del procesamiento."
+    }
+   ],
+   "fuente": "Código Procesal Penal de la Nación (ley 23.984), arts. 306, 309 y 336",
+   "autor": "",
+   "enlace": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/383/texact.htm",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "falta de mérito",
+    "procesamiento",
+    "sobreseimiento"
+   ],
+   "vinculos": [
+    "der-sobreseimiento-procesamiento"
+   ]
+  },
+  {
+   "id": "der-animal-sandra-cfcp",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "Orangutana Sandra: sujeto de derechos (CFCP, 2014)",
+   "texto": "En \"Orangutana Sandra\" (18/12/2014), la Sala II de la Cámara Federal de Casación Penal resolvió un hábeas corpus a favor de una orangutana del Zoológico de Buenos Aires. Sostuvo que, a partir de una interpretación jurídica dinámica y no estática, corresponde reconocer al animal el carácter de sujeto de derechos, porque los sujetos no humanos son titulares de derechos, y remitió el caso a la justicia penal, contravencional y de faltas de la Ciudad. Es el precedente más citado del país en la materia. En 2024, en \"Semino\", el voto del juez Slokar reafirmó esa línea.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué reconoció la CFCP en \"Orangutana Sandra\"?",
+     "respuesta": "Que el animal es sujeto de derechos, por una interpretación jurídica dinámica."
+    },
+    {
+     "pregunta": "¿Qué tribunal resolvió \"Orangutana Sandra\" y cuándo?",
+     "respuesta": "La Sala II de la Cámara Federal de Casación Penal, el 18/12/2014."
+    }
+   ],
+   "fuente": "CFCP, Sala II, \"Orangutana Sandra s/ recurso de casación s/ hábeas corpus\", CCC 68831/2014/CFC1, reg. 2603/14, 18/12/2014",
+   "autor": "",
+   "enlace": "https://www.csjn.gov.ar/archivo-cij/nota-14651-Casaci-n-reconoce-derechos-a-los-animales-y-declina-en-un-caso-la-competencia-en-el-fueropenal-de-la-Ciudad.html",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "sujeto de derecho",
+    "hábeas corpus",
+    "primates"
+   ],
+   "vinculos": [
+    "der-animal-sandra-cayt",
+    "der-animal-cecilia"
+   ]
+  },
+  {
+   "id": "der-animal-sandra-cayt",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "Sandra en el fuero contencioso: persona no humana y revocación",
+   "texto": "En el amparo por la orangutana Sandra, el Juzgado Contencioso Administrativo y Tributario N° 4 de la Ciudad (21/10/2015) la reconoció como persona no humana y sujeto de derechos, conforme a la Ley 14.346 y al Código Civil y Comercial. La Sala I de la Cámara del fuero (14/06/2016) revocó ese reconocimiento, aunque sin tomar posición sobre la calidad de persona no humana, y confirmó las condiciones de hábitat ordenadas. Sostuvo que no estaba controvertido que Sandra debe ser protegida de malos tratos y actos de crueldad, por ser un ser dotado de sensibilidad.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué revocó la Cámara CAyT en el caso Sandra?",
+     "respuesta": "El reconocimiento de Sandra como sujeto de derecho dispuesto en primera instancia."
+    },
+    {
+     "pregunta": "¿Qué consideró indiscutido la Cámara?",
+     "respuesta": "Que Sandra debe ser protegida de malos tratos por ser un ser dotado de sensibilidad."
+    }
+   ],
+   "fuente": "Juzg. CAyT N° 4 CABA, \"Asociación de Funcionarios y Abogados por los Derechos de los Animales y otros c/ GCBA s/ amparo\", A2174-2015/0, 21/10/2015; Cám. CAyT CABA, Sala I, misma causa, 14/06/2016",
+   "autor": "",
+   "enlace": "https://descajus.jusbaires.gob.ar/app/uploads/2023/05/2174J15-Asoc.-de-Funcionarios-y-abogados-por-los-derechos-de-los-animales-y-otros-c.-GCBA-s.-Amparo..pdf",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "sujeto de derecho",
+    "amparo",
+    "primates"
+   ],
+   "vinculos": [
+    "der-animal-sandra-cfcp"
+   ]
+  },
+  {
+   "id": "der-animal-cecilia",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "Chimpancé Cecilia: hábeas corpus y sujeto de derecho no humano",
+   "texto": "El Tercer Juzgado de Garantías de Mendoza (03/11/2016) hizo lugar a un hábeas corpus presentado a favor de Cecilia, una chimpancé del Zoológico de Mendoza. La declaró sujeto de derecho no humano y ordenó su traslado al Santuario de Sorocaba, en Brasil. La jueza afirmó que los primates son personas en tanto sujetos de derechos no humanos y que poseen un catálogo de derechos fundamentales. Junto con \"Sandra\", es uno de los casos fundacionales del reconocimiento judicial de derechos a los animales en la Argentina.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué dispuso el juzgado en el caso de la chimpancé Cecilia?",
+     "respuesta": "La declaró sujeto de derecho no humano y ordenó su traslado al Santuario de Sorocaba."
+    },
+    {
+     "pregunta": "¿Por qué vía se planteó el caso Cecilia?",
+     "respuesta": "Por hábeas corpus."
+    }
+   ],
+   "fuente": "3° Juzgado de Garantías de Mendoza, \"Presentación efectuada por A.F.A.D.A. respecto del chimpancé Cecilia - sujeto no humano\", P-72.254/15, 03/11/2016",
+   "autor": "",
+   "enlace": "https://descajus.jusbaires.gob.ar/app/uploads/2023/09/72254J16-.pdf",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "sujeto de derecho",
+    "hábeas corpus",
+    "primates"
+   ],
+   "vinculos": [
+    "der-animal-sandra-cfcp"
+   ]
+  },
+  {
+   "id": "der-animal-ley14346-sujeto",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "Ley 14.346: el animal es la víctima",
+   "texto": "Varios tribunales derivan la condición de sujeto de derecho de la calidad de víctima que la Ley 14.346 asigna al animal. En el caso \"Poli\" (Mendoza, 2015), un juzgado correccional sostuvo que la ley no protege el sentimiento de piedad hacia los animales, sino a los animales como sujetos de derechos: la conducta no recae sobre una cosa sino sobre un sujeto digno de protección. En Paraná (2023), un juzgado de garantías citó a Zaffaroni en cuanto a que el bien jurídico del maltrato es el derecho del propio animal a no ser objeto de la crueldad humana.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué protege la Ley 14.346 según el fallo \"Poli\"?",
+     "respuesta": "Al animal como sujeto de derechos, no el sentimiento de piedad humana."
+    },
+    {
+     "pregunta": "¿Cuál es el bien jurídico del maltrato animal según Zaffaroni?",
+     "respuesta": "El derecho del propio animal a no ser objeto de la crueldad humana."
+    }
+   ],
+   "fuente": "1° Juzg. Correccional de San Martín (Mendoza), \"F. c/ Sieli Ricci, Mauricio Rafael p/ maltrato y crueldad animal\", autos 36.598, 20/04/2015",
+   "autor": "",
+   "enlace": "https://www.pensamientopenal.com.ar/system/files/2015/05/fallos41037.pdf",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "Ley 14.346",
+    "bien jurídico",
+    "víctima"
+   ],
+   "vinculos": [
+    "der-animal-querella-fundacion",
+    "der-animal-ley-2786"
+   ]
+  },
+  {
+   "id": "der-animal-querella-fundacion",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "Una fundación como querellante en representación del animal",
+   "texto": "El Juzgado de Garantías N° 3 de Paraná (20/04/2023) admitió como querellante particular a una fundación protectora en una causa por infracción a la Ley 14.346. Razonó que el animal es víctima, sujeto de derecho e incapaz de hecho, por lo que requiere representación para hacer valer sus derechos en el proceso. Sostuvo que los sujetos no humanos son titulares de derechos y que, siendo el bien jurídico el derecho del propio animal a no sufrir crueldad, es menester reconocerle el carácter de sujeto de derecho.",
+   "preguntas": [
+    {
+     "pregunta": "¿Por qué se admitió a la fundación como querellante?",
+     "respuesta": "Porque el animal es víctima y sujeto de derecho incapaz de hecho que requiere representación."
+    }
+   ],
+   "fuente": "Juzgado de Garantías N° 3 de Paraná, \"G. C. S. s/ infracción a la Ley N° 14.346\", legajo OGA 24681, 20/04/2023",
+   "autor": "",
+   "enlace": "https://www.jusentrerios.gov.ar/wp-content/uploads/2023/04/644294084fe53400090d4613.pdf",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "querella",
+    "Ley 14.346",
+    "representación"
+   ],
+   "vinculos": [
+    "der-animal-ley14346-sujeto"
+   ]
+  },
+  {
+   "id": "der-animal-coco",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "El mono Coco: libertad de un sujeto de derecho",
+   "texto": "El Juzgado Penal, Contravencional y de Faltas N° 4 de la Ciudad (22/12/2021) dispuso la libertad total y absoluta de \"Coco\", un mono carayá, en su carácter de animal no humano sujeto de derecho. Razonó que, si los animales son víctimas en tanto seres sintientes, ello conlleva su reconocimiento implícito como sujetos de derecho. El caso muestra cómo la calidad de víctima que asigna la ley penal se traduce en decisiones concretas sobre el destino del animal.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué dispuso el juzgado sobre el mono Coco?",
+     "respuesta": "Su libertad total y absoluta como animal no humano sujeto de derecho."
+    },
+    {
+     "pregunta": "¿De qué deriva el juzgado la condición de sujeto?",
+     "respuesta": "De su calidad de víctima en tanto ser sintiente."
+    }
+   ],
+   "fuente": "Juzg. PCyF N° 4 CABA, \"Robledo, Leandro Nicolás y otros s/ 239\", IPP 246466/2021-0, 22/12/2021",
+   "autor": "",
+   "enlace": "https://www.animallaw.info/sites/default/files/Coco_howler_monkey_Argentina.pdf",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "sujeto de derecho",
+    "primates",
+    "víctima"
+   ],
+   "vinculos": [
+    "der-animal-ley14346-sujeto"
+   ]
+  },
+  {
+   "id": "der-animal-ventura",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "Sujetos de derecho, pero no los mismos derechos que los humanos",
+   "texto": "En \"Ventura\" (15/09/2022), la Sala II de la Cámara Penal, Contravencional y de Faltas de la Ciudad confirmó la custodia definitiva de ocho perros de un criadero. El voto del juez Bosch sostuvo que la voluntad legislativa parece reconocer que los animales podrían ser sujetos de derechos. Aclaró que esa categoría no significa que sean titulares de los mismos derechos que los seres humanos, sino que se les reconocen sus propios derechos como parte de la obligación de respeto a la vida y a su dignidad de ser sintiente.",
+   "preguntas": [
+    {
+     "pregunta": "¿Ser sujeto de derecho implica tener los mismos derechos que un humano?",
+     "respuesta": "No: implica reconocerle sus propios derechos como ser sintiente."
+    },
+    {
+     "pregunta": "¿Qué confirmó la Cámara en \"Ventura\"?",
+     "respuesta": "La custodia definitiva de ocho perros de un criadero."
+    }
+   ],
+   "fuente": "Cám. PPJCyF CABA, Sala II, \"Ventura, Daniela Inés s/ 126\", DEB 12577/2020-1, 15/09/2022",
+   "autor": "",
+   "enlace": "https://pensamientopenal.com.ar/index.php/system/files/Documento_Editado711.pdf",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "sujeto de derecho",
+    "seres sintientes",
+    "custodia"
+   ],
+   "vinculos": [
+    "der-animal-destino"
+   ]
+  },
+  {
+   "id": "der-animal-destino",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "El destino del animal se decide según su condición de sujeto",
+   "texto": "En una causa por un criadero, el Juzgado Penal, Contravencional y de Faltas N° 15 de la Ciudad (2024) declaró sujetos de derechos a diecisiete perros y dispuso su entrega definitiva al grupo familiar interespecie que ejercía su cuidado. La Sala I de la Cámara (08/08/2024), aunque absolvió por recalificar el hecho como contravención, compartió esa caracterización y sostuvo que, cuando debe decidirse el destino de un animal, es menester tener en cuenta su estatus jurídico como sujeto de derechos.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué debe considerarse al decidir el destino de un animal, según la Sala I?",
+     "respuesta": "Su estatus jurídico como sujeto de derechos."
+    },
+    {
+     "pregunta": "¿A quién se entregaron los perros en primera instancia?",
+     "respuesta": "Al grupo familiar interespecie que ejercía su cuidado."
+    }
+   ],
+   "fuente": "Juzg. PCyF N° 15 CABA, \"O, D P s/ 1\", DEB 33094/2022-1, fundamentos del 08/04/2024; Cám. PPJCyF CABA, Sala I, INC 33094/2022-2, 08/08/2024",
+   "autor": "",
+   "enlace": "https://descajus.jusbaires.gob.ar/app/uploads/2024/04/33094J24-1.pdf",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "sujeto de derecho",
+    "custodia",
+    "familia interespecie"
+   ],
+   "vinculos": [
+    "der-animal-ventura"
+   ]
+  },
+  {
+   "id": "der-animal-elefantes",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "Elefantes de Mendoza: persona no humana como estándar",
+   "texto": "La Sala B de la Cámara Federal de Mendoza (14/09/2021), en un hábeas corpus a favor de los elefantes del Ecoparque, no hizo lugar a la apelación, pero reafirmó el carácter de persona no humana de esos animales. Lo presentó como un estándar jurídico consagrado por la Cámara Federal de Casación Penal en \"Orangutana Sandra\". Se trata de un obiter dictum: el hábeas corpus no prosperó, pero la afirmación muestra la difusión del criterio en la justicia federal.",
+   "preguntas": [
+    {
+     "pregunta": "¿Prosperó el hábeas corpus de los elefantes?",
+     "respuesta": "No; la afirmación sobre persona no humana es un obiter dictum."
+    },
+    {
+     "pregunta": "¿En qué precedente se apoyó la Cámara?",
+     "respuesta": "\"Orangutana Sandra\" de la CFCP."
+    }
+   ],
+   "fuente": "Cám. Fed. Mendoza, Sala B, \"Presentante: Fundación Tekove Mymbra s/ hábeas corpus\", FMZ 13623/2021/CA1, 14/09/2021",
+   "autor": "",
+   "enlace": "https://pensamientopenal.com.ar/system/files/fallos89549.pdf",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "persona no humana",
+    "hábeas corpus"
+   ],
+   "vinculos": [
+    "der-animal-sandra-cfcp"
+   ]
+  },
+  {
+   "id": "der-animal-comparado",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "Animales sujetos de derecho en el derecho comparado",
+   "texto": "La Corte Constitucional de Ecuador, en el caso de la mona \"Estrellita\" (2022), sostuvo que el reconocimiento de los animales como sujetos de derechos es la fase más reciente de su protección, fundada en su valor intrínseco como seres vivos. En Colombia, la Corte Suprema concedió en 2017 un hábeas corpus al oso \"Chucho\" como sujeto de derecho sintiente, pero la decisión fue dejada sin efecto, y la Corte Constitucional (SU-016/20) sostuvo que el hábeas corpus procede solo respecto de seres humanos. En Pakistán, el Tribunal Superior de Islamabad (2020) afirmó que los animales tienen derechos naturales.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué sostuvo la Corte Constitucional de Ecuador en \"Estrellita\"?",
+     "respuesta": "Que reconocer a los animales como sujetos de derechos es la fase más reciente de su protección."
+    },
+    {
+     "pregunta": "¿Qué resolvió la Corte Constitucional colombiana en la SU-016/20?",
+     "respuesta": "Que el hábeas corpus procede solo respecto de seres humanos."
+    }
+   ],
+   "fuente": "Corte Constitucional del Ecuador, Sentencia 253-20-JH/22, 27/01/2022; Corte Constitucional de Colombia, SU-016/20, 23/01/2020; Corte Suprema de Justicia de Colombia, AHC4806-2017, 26/07/2017; Tribunal Superior de Islamabad, W.P. 1155/2019, 21/05/2020",
+   "autor": "",
+   "enlace": "https://www.corteconstitucional.gov.co/Relatoria/2020/SU016-20.htm",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "derecho comparado",
+    "sujeto de derecho"
+   ],
+   "vinculos": [
+    "der-animal-sandra-cfcp"
+   ]
+  },
+  {
+   "id": "der-animal-limites",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "La categoría de sujeto de derecho no es unánime",
+   "texto": "No todos los tribunales adoptan la categoría. La Cámara CAyT de la Ciudad revocó en 2016 la declaración de Sandra como sujeto de derecho. En Entre Ríos, el amparo \"Oro Verde\" (2025) consideró que la condición de los animales en el Código Civil y Comercial permanece en plena vigencia. En el fuero civil nacional, la Sala L (2025) sostuvo que los animales siguen siendo cosas y que la familia multiespecie carece de reconocimiento legal. La discusión sigue abierta y depende en gran parte del fuero: es más firme en el penal, donde la ley ubica al animal como víctima.",
+   "preguntas": [
+    {
+     "pregunta": "¿En qué fuero tiene más apoyo la categoría de sujeto de derecho?",
+     "respuesta": "En el penal, donde la Ley 14.346 ubica al animal como víctima."
+    },
+    {
+     "pregunta": "¿Qué sostuvo el amparo \"Oro Verde\" (2025)?",
+     "respuesta": "Que la condición de los animales en el Código Civil y Comercial sigue vigente."
+    }
+   ],
+   "fuente": "Poder Judicial de Entre Ríos, amparo \"Oro Verde\", expte. 9190, 27/09/2025; Cám. CAyT CABA, Sala I, 14/06/2016; Cám. Nac. Civ., Sala L, 07/02/2025",
+   "autor": "",
+   "enlace": "https://www.jusentrerios.gov.ar/wp-content/uploads/2025/09/SENTENCIA-AMPARO-ORO-VERDE.pdf",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "sujeto de derecho",
+    "Código Civil y Comercial"
+   ],
+   "vinculos": [
+    "der-animal-sandra-cayt",
+    "der-animal-ley14346-sujeto"
+   ]
+  },
+  {
+   "id": "der-ley-27330",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "Ley 27.330: prohibición de las carreras de perros",
+   "texto": "La Ley 27.330 prohíbe en todo el territorio nacional la realización de carreras de perros, cualquiera sea su raza (art. 1). Quien por cualquier título las organice, promueva, facilite o realice será reprimido con prisión de tres meses a cuatro años y multa de cuatro mil a ochenta mil pesos (art. 2). La ley se tiene como complementaria del Código Penal (art. 3). En la práctica, muchos procesos terminan por suspensión del juicio a prueba, y algunos por falta de prueba sobre cuál de los verbos típicos realizó cada imputado.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué verbos típicos contiene el art. 2 de la Ley 27.330?",
+     "respuesta": "Organizar, promover, facilitar o realizar una carrera de perros."
+    },
+    {
+     "pregunta": "¿Qué pena prevé la Ley 27.330?",
+     "respuesta": "Prisión de tres meses a cuatro años y multa de $4.000 a $80.000."
+    }
+   ],
+   "fuente": "Ley 27.330, arts. 1 a 3",
+   "autor": "",
+   "enlace": "https://www.argentina.gob.ar/normativa/nacional/ley-27330-268503/texto",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "carreras de perros",
+    "Ley 27.330"
+   ],
+   "vinculos": [
+    "der-animal-ley14346-sujeto"
+   ]
+  },
+  {
+   "id": "der-animal-cautelar-luna",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "El animal secuestrado no se restituye mientras dure el riesgo",
+   "texto": "En una causa por mantener a una perra en un lugar inadecuado (art. 128 CC, hoy 140), la Sala I de la Cámara Penal, Contravencional y de Faltas de la Ciudad (26/08/2022) confirmó el rechazo de su restitución y mantuvo la medida cautelar hasta el final del proceso. Valoró el informe veterinario sobre su delgadez y las condiciones en que vivía. Explicó que el comiso es una sanción accesoria (art. 35 CC) y que la restitución procede cuando el animal ya no es necesario para el proceso (art. 120 CPPCABA), lo que no ocurre si debe asegurarse un eventual comiso.",
+   "preguntas": [
+    {
+     "pregunta": "¿Por qué se mantuvo la cautelar sobre la perra?",
+     "respuesta": "Por el riesgo acreditado para su bienestar y para asegurar un eventual comiso."
+    },
+    {
+     "pregunta": "¿Qué norma regula la restitución de lo secuestrado en el proceso de la Ciudad?",
+     "respuesta": "El art. 120 CPPCABA, aplicable por el art. 6 de la ley de procedimiento contravencional."
+    }
+   ],
+   "fuente": "Cám. PPJCyF CABA, Sala I, \"L., G. s/ art. 128 mantener animales en lugares inadecuados\", INC 16091/2022-1, 26/08/2022",
+   "autor": "",
+   "enlace": "https://juristeca.jusbaires.gob.ar/?p=16276",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "medidas cautelares",
+    "comiso",
+    "contravenciones"
+   ],
+   "vinculos": [
+    "der-animal-destino"
+   ]
+  },
+  {
+   "id": "der-estafa-estructura",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Estructura de la estafa: engaño, error, disposición y perjuicio",
+   "texto": "Según Donna y de la Fuente, la estafa exige, en este orden, un ardid o engaño, el error de la víctima, una disposición patrimonial y un perjuicio, vinculados por una relación de causalidad o de imputación objetiva: el fraude debe generar el error y, sobre esa base, la víctima debe realizar la disposición perjudicial. El ardid o engaño es el punto central: si falta, el delito se descarta aunque haya error y perjuicio. Los ejemplos del art. 172 del Código Penal (nombre supuesto, calidad simulada, falsos títulos, etc.) son enunciativos, como lo muestra la fórmula \"cualquier otro ardid o engaño\".",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué elementos exige la estafa y en qué orden?",
+     "respuesta": "Ardid o engaño, error, disposición patrimonial y perjuicio, unidos causalmente."
+    },
+    {
+     "pregunta": "¿Qué pasa si hay error y perjuicio pero no ardid?",
+     "respuesta": "No hay estafa: el ardid o engaño es el elemento central."
+    }
+   ],
+   "fuente": "Donna, E. A., y de la Fuente, J. E., \"Aspectos generales del tipo penal de estafa\", Revista Latinoamericana de Derecho (UNAM)",
+   "autor": "Edgardo Alberto Donna y Javier Esteban de la Fuente",
+   "enlace": "https://revistas-colaboracion.juridicas.unam.mx/index.php/latinoamericana-derecho/article/download/21276/18950",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "estafa",
+    "ardid",
+    "doctrina"
+   ],
+   "vinculos": [
+    "der-estafa-bien-juridico",
+    "der-estafa-simple-mentira"
+   ]
+  },
+  {
+   "id": "der-estafa-bien-juridico",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "Estafa: el bien protegido es el patrimonio, no la buena fe",
+   "texto": "Para Donna y de la Fuente, el bien jurídico de la estafa es el patrimonio globalmente considerado, como universalidad, y no la buena fe en los negocios. Si lo protegido fuera la buena fe, el delito se consumaría con el solo engaño, sin necesidad de perjuicio, solución que la ley no admite. Por eso la estafa se perfecciona cuando la conducta se traduce en una disminución del valor económico del patrimonio de la víctima, y solo cuentan los perjuicios derivados directamente del acto de disposición.",
+   "preguntas": [
+    {
+     "pregunta": "¿Cuál es el bien jurídico de la estafa según Donna y de la Fuente?",
+     "respuesta": "El patrimonio globalmente considerado."
+    },
+    {
+     "pregunta": "¿Por qué no puede ser la buena fe?",
+     "respuesta": "Porque entonces bastaría el engaño sin perjuicio para consumar el delito."
+    }
+   ],
+   "fuente": "Donna, E. A., y de la Fuente, J. E., \"Aspectos generales del tipo penal de estafa\", Revista Latinoamericana de Derecho (UNAM)",
+   "autor": "Edgardo Alberto Donna y Javier Esteban de la Fuente",
+   "enlace": "https://revistas-colaboracion.juridicas.unam.mx/index.php/latinoamericana-derecho/article/download/21276/18950",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "estafa",
+    "bien jurídico",
+    "doctrina"
+   ],
+   "vinculos": [
+    "der-estafa-estructura"
+   ]
+  },
+  {
+   "id": "der-27330-buompadre",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "Ley 27.330 según Buompadre: peligro abstracto y simple actividad",
+   "texto": "Para Jorge Eduardo Buompadre, el delito de la Ley 27.330 es de acciones alternativas, de simple actividad y de peligro abstracto: se consuma con la sola realización de alguna acción típica, por ejemplo promocionar una carrera en redes sociales, aunque no haya peligro concreto para el animal. No exige un elemento subjetivo distinto del dolo, como el fin de lucro. Aunque la ley dice \"cualquiera sea su raza\", entiende que debe tratarse de un perro apto para carreras de velocidad. Critica la pena como excesiva frente a las Leyes 14.346 y 22.421, y advierte que debe evitarse castigar conductas neutrales.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué clase de delito es el de la Ley 27.330 según Buompadre?",
+     "respuesta": "De acciones alternativas, simple actividad y peligro abstracto."
+    },
+    {
+     "pregunta": "¿Exige fin de lucro?",
+     "respuesta": "No: basta el dolo, sin elemento subjetivo especial."
+    }
+   ],
+   "fuente": "Buompadre, J. E., \"Ley N° 27.330/16 de prohibición de carreras de perros\", Revista Pensamiento Penal, 2021",
+   "autor": "Jorge Eduardo Buompadre",
+   "enlace": "https://pensamientopenal.com.ar/doctrina/88926-ley-no-2733016-prohibicion-carreras-perros",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "carreras de perros",
+    "peligro abstracto",
+    "doctrina"
+   ],
+   "vinculos": [
+    "der-ley-27330",
+    "der-27330-levene"
+   ]
+  },
+  {
+   "id": "der-27330-levene",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "Ley 27.330: la crítica de \"ley penal innecesaria\"",
+   "texto": "Levene (n.), Fiori y Anderson sostienen que la Ley 27.330 es una ley penal innecesaria y un exceso de legislación punitiva. A su juicio, bastaban severas sanciones contravencionales, como multas fuertes, decomiso de los animales y clausura de los establecimientos, o penas alternativas como trabajos comunitarios, porque la prisión prevista suele terminar en condenas de ejecución condicional sin efecto preventivo. Aclaran que su postura no niega la protección de los animales, sino que propone canalizarla por vías administrativas y educativas más rápidas y eficaces.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué proponen los autores en lugar de la pena de prisión?",
+     "respuesta": "Sanciones contravencionales severas y medidas alternativas, con educación y concientización."
+    },
+    {
+     "pregunta": "¿Por qué consideran ineficaz la prisión prevista?",
+     "respuesta": "Porque suele derivar en condenas de ejecución condicional sin efecto preventivo."
+    }
+   ],
+   "fuente": "Levene (n.), R., Fiori, A., y Anderson, P., \"Ley 27330 de prohibición de carreras de galgos: una ley penal innecesaria\", Aequitas Virtual (USAL), 2025",
+   "autor": "Ricardo Levene (nieto), Agustina Fiori y Pedro Anderson",
+   "enlace": "https://p3.usal.edu.ar/index.php/aequitasvirtual/article/download/7389/9777/27833",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "carreras de perros",
+    "política criminal",
+    "doctrina"
+   ],
+   "vinculos": [
+    "der-ley-27330",
+    "der-27330-buompadre"
+   ]
+  },
+  {
+   "id": "der-ilarraz",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho penal",
+   "titulo": "\"Ilarraz\" (CSJN, 2025): la prescripción y el principio de legalidad",
+   "texto": "El 1 de julio de 2025, la Corte Suprema, por mayoría, dejó sin efecto la sentencia del Superior Tribunal de Entre Ríos que había considerado imprescriptibles abusos sexuales cometidos contra niños entre 1988 y 1992, declaró prescripta la acción y sobreseyó al imputado. Sostuvo que la prescripción integra el principio de legalidad penal y la reserva de ley, que no procede la analogía con los delitos de lesa humanidad y que los tratados que consagran la tutela judicial efectiva deben armonizarse con el art. 18 de la Constitución. Toda flexibilización de la legalidad en perjuicio del imputado es, para la Corte, inconstitucional.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué resolvió la Corte en \"Ilarraz\"?",
+     "respuesta": "Declaró prescripta la acción y sobreseyó, por aplicación del principio de legalidad."
+    },
+    {
+     "pregunta": "¿Admitió la analogía con los delitos de lesa humanidad?",
+     "respuesta": "No."
+    }
+   ],
+   "fuente": "CSJN, \"Ilarraz, Justo José s/ promoción a la corrupción de menores agravada...\", CSJ 1245/2020, 01/07/2025",
+   "autor": "",
+   "enlace": "https://repositorio.mpd.gov.ar/jspui/bitstream/123456789/5734/1/Ilarraz%20%28causa%20N%c2%b0%201245%29.pdf",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "prescripción",
+    "legalidad",
+    "CSJN"
+   ],
+   "vinculos": [
+    "der-prescripcion-abuso-irretroactiva",
+    "der-funes-limites"
+   ]
+  },
+  {
+   "id": "der-huellas-contravenciones",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "Ley Huellas (CABA): las contravenciones con animales",
+   "texto": "La Ley 6.173 (2019) incorporó al Código Contravencional de la Ciudad el Título VI, \"Protección y cuidado de animales domésticos\". La Ley 6.839 (2025), conocida como Ley Huellas, lo reformó. Hoy sanciona, siempre que no haya delito: omitir recaudos de cuidado de un animal a cargo (art. 140); abandonarlo (art. 141); mantenerlo en instalaciones o espacios cerrados inadecuados que afecten su salud, higiene o esparcimiento (art. 142); dejarlo en un vehículo cerrado sin aire adecuado (art. 142 bis); menoscabar su integridad, por ejemplo tiñéndolo con fines degradantes o sometiéndolo a prácticas que le causen sufrimiento (art. 143), y la cría ilegal (art. 143 bis).",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué ley incorporó el Título VI sobre animales domésticos al Código Contravencional?",
+     "respuesta": "La Ley 6.173 de 2019."
+    },
+    {
+     "pregunta": "¿Qué conducta sanciona el art. 142 bis incorporado por la Ley Huellas?",
+     "respuesta": "Dejar a un animal doméstico en un vehículo cerrado sin circulación de aire adecuada."
+    }
+   ],
+   "fuente": "Ley 6.839 CABA (B.O.C.B.A. 7228, 20/10/2025), que reforma la Ley 1.472; Ley 6.173 CABA (2019)",
+   "autor": "",
+   "enlace": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/819902",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "Ley Huellas",
+    "contravenciones",
+    "CABA"
+   ],
+   "vinculos": [
+    "der-huellas-prohibicion-tutela",
+    "der-huellas-azuzar"
+   ]
+  },
+  {
+   "id": "der-huellas-prohibicion-tutela",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "Ley Huellas: prohibición de tutela y contacto con animales",
+   "texto": "La Ley 6.839 creó la sanción accesoria de prohibición de tutela y contacto con animales domésticos, de hasta dos años (arts. 23 y 25 del Código Contravencional). Se impone siempre, junto con la sanción principal, a quien sea condenado por abandonar un animal (art. 141), menoscabar su integridad (art. 143) o criar animales ilegalmente (art. 143 bis), por un plazo de seis meses a dos años, e implica no interactuar de ninguna forma con animales domésticos. La ley creó además un Registro de infractores a la Ley de Maltrato Animal (art. 51 bis), y destina las multas del Título VI a programas de bienestar animal.",
+   "preguntas": [
+    {
+     "pregunta": "¿En qué contravenciones es obligatoria la prohibición de tutela y contacto?",
+     "respuesta": "Abandono (art. 141), menoscabo de la integridad (art. 143) y cría ilegal (art. 143 bis)."
+    },
+    {
+     "pregunta": "¿Cuánto puede durar esa prohibición?",
+     "respuesta": "De seis meses a dos años."
+    }
+   ],
+   "fuente": "Ley 6.839 CABA, arts. 1, 2, 4, 7, 10 y 11",
+   "autor": "",
+   "enlace": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/819902",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "Ley Huellas",
+    "sanciones accesorias",
+    "CABA"
+   ],
+   "vinculos": [
+    "der-huellas-contravenciones"
+   ]
+  },
+  {
+   "id": "der-huellas-azuzar",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derecho animal",
+   "titulo": "Azuzar animales y omitir recaudos con peligro para terceros",
+   "texto": "El art. 59 del Código Contravencional de la Ciudad, según la Ley 6.839, sanciona a quien deliberadamente espanta, azuza u hostiga a un animal con peligro para éste o para terceros, siempre que no haya delito. Con la misma pena castiga a quien omite los recaudos de cuidado de un animal a su cargo con peligro para terceros. La sanción es de quince a treinta días de trabajo de utilidad pública o multa de 1.000 a 2.500 unidades fijas, y se duplica si se pone en peligro a menores de 18 años, mayores de 70 o personas con discapacidad.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué conductas sanciona el art. 59 del Código Contravencional?",
+     "respuesta": "Espantar, azuzar u hostigar a un animal con peligro, y omitir recaudos con peligro para terceros."
+    },
+    {
+     "pregunta": "¿Cuándo se duplica la sanción?",
+     "respuesta": "Si se pone en peligro a menores de 18, mayores de 70 o personas con discapacidad."
+    }
+   ],
+   "fuente": "Ley 6.839 CABA, art. 5 (art. 59 del Código Contravencional)",
+   "autor": "",
+   "enlace": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/819902",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "Ley Huellas",
+    "contravenciones",
+    "CABA"
+   ],
+   "vinculos": [
+    "der-huellas-contravenciones"
+   ]
+  },
+  {
+   "id": "der-cedaw",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Derechos humanos",
+   "titulo": "CEDAW: qué es la discriminación contra la mujer",
+   "texto": "La Convención sobre la eliminación de todas las formas de discriminación contra la mujer (CEDAW), aprobada por la ONU en 1979, fue aprobada en la Argentina por la Ley 23.179 (1985) y tiene jerarquía constitucional (art. 75, inc. 22, CN). Su art. 1 define la discriminación contra la mujer como toda distinción, exclusión o restricción basada en el sexo que tenga por objeto o resultado menoscabar o anular el reconocimiento, goce o ejercicio de sus derechos humanos y libertades fundamentales. Por el art. 2, los Estados se obligan, entre otras cosas, a derogar las disposiciones penales que la discriminen.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué ley aprobó la CEDAW en la Argentina?",
+     "respuesta": "La Ley 23.179, de 1985."
+    },
+    {
+     "pregunta": "¿Qué jerarquía tiene la CEDAW?",
+     "respuesta": "Constitucional, por el art. 75, inc. 22, de la Constitución."
+    }
+   ],
+   "fuente": "Ley 23.179; CEDAW, arts. 1 y 2; Constitución Nacional, art. 75, inc. 22",
+   "autor": "",
+   "enlace": "https://www.argentina.gob.ar/normativa/nacional/26305/texto",
+   "vigencia": "2026-11-23",
+   "etiquetas": [
+    "CEDAW",
+    "género",
+    "tratados"
+   ],
+   "vinculos": []
+  }
+ ]
+}
