@@ -1,7 +1,7 @@
 {
  "formato": "ideario-catalogo",
- "version": 12,
- "actualizado": "2026-11-22",
+ "version": 13,
+ "actualizado": "2026-11-29",
  "tarjetas": [
   {
    "id": "der-juicio-previo",
@@ -2672,6 +2672,98 @@
     "tratados"
    ],
    "vinculos": []
+  },
+  {
+   "id": "der-desalojo-posesion",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Proceso civil",
+   "titulo": "Desalojo: no basta decir que se es poseedor",
+   "texto": "En el juicio de desalojo, al demandado no le basta afirmar que es poseedor para obligar al actor a acudir a las acciones reales o posesorias: debe acreditar, al menos con verosimilitud, la posesión que invoca. En \"Puga\" (27/09/2021), la Suprema Corte bonaerense agregó que una ocupación material prolongada no prueba por sí sola el ánimo de dueño, y que el plano para usucapir es un requisito instrumental que no acredita actos posesorios. Si la posesión no se acredita siquiera como verosímil, la resistencia es una estrategia dilatoria y el desalojo procede. Comprobar esa verosimilitud es una cuestión de hecho, revisable en casación solo ante absurdo.",
+   "preguntas": [
+    {
+     "pregunta": "¿Alcanza con que el demandado por desalojo invoque la posesión para frenar la acción?",
+     "respuesta": "No: debe acreditarla al menos con verosimilitud."
+    },
+    {
+     "pregunta": "¿Una ocupación de muchos años prueba la posesión?",
+     "respuesta": "No por sí sola: la relación material prolongada no demuestra el ánimo de dueño."
+    },
+    {
+     "pregunta": "¿Qué valor tiene el plano para usucapir como prueba de posesión?",
+     "respuesta": "Por principio, no prueba ningún acto posesorio: es un requisito instrumental que individualiza el bien."
+    }
+   ],
+   "fuente": "SCBA, C. 123.365, \"Puga, María del Carmen c/ Trani, Juana Rosa y otro s/ desalojo\", 27/09/2021 (reseñada en la Memoria de Presidencia 2021-2022)",
+   "autor": "",
+   "enlace": "https://www.scba.gov.ar/memorias/Memoria-LEG%202021-2022.pdf",
+   "vigencia": "2026-11-29",
+   "etiquetas": [
+    "desalojo",
+    "posesión",
+    "SCBA"
+   ],
+   "vinculos": []
+  },
+  {
+   "id": "der-barrios-indexacion",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Obligaciones",
+   "titulo": "\"Barrios\": inconstitucionalidad de la prohibición de indexar",
+   "texto": "La Suprema Corte bonaerense declaró en \"Barrios\" la inconstitucionalidad sobrevenida del art. 7 de la Ley 23.928 (texto según Ley 25.561), que prohíbe actualizar las deudas de dinero, y su inaplicabilidad al caso. La declaración procede cuando mantener el nominalismo, frente a una alternativa plausible de conservar el capital mediante índices, produce resultados desproporcionados que lesionan el derecho de propiedad y la defensa en juicio. No es automática: se examina caso por caso y solo si el problema no puede resolverse con normas análogas u otros instrumentos de preservación del valor. El fallo reemplazó la doctrina anterior, que aplicaba capital nominal más la tasa pasiva del Banco Provincia.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué norma declaró inconstitucional la SCBA en \"Barrios\"?",
+     "respuesta": "El art. 7 de la Ley 23.928, texto según Ley 25.561, que prohíbe la actualización monetaria."
+    },
+    {
+     "pregunta": "¿La inconstitucionalidad opera en todos los casos?",
+     "respuesta": "No: se examina caso por caso, cuando el nominalismo produce un resultado desproporcionado y no hay otra vía de preservar el capital."
+    }
+   ],
+   "fuente": "SCBA, C. 124.096, \"Barrios, Héctor Francisco y otra c/ Lascano, Sandra Beatriz y otra s/ daños y perjuicios\", 17/04/2024, voto del juez Soria",
+   "autor": "",
+   "enlace": "https://www.scba.gov.ar/includes/descarga.asp?id=54321&n=Ver%20sentencia%20(causa%20C124.096).pdf",
+   "vigencia": "2026-11-29",
+   "etiquetas": [
+    "actualización monetaria",
+    "Ley 23.928",
+    "SCBA"
+   ],
+   "vinculos": [
+    "der-barrios-pautas"
+   ]
+  },
+  {
+   "id": "der-barrios-pautas",
+   "version": 1,
+   "tema": "Derecho",
+   "subtema": "Obligaciones",
+   "titulo": "\"Barrios\": cómo se actualiza el crédito",
+   "texto": "Según \"Barrios\", el juez elige fundadamente el mecanismo de actualización más idóneo para el caso, según la índole del conflicto, la relación jurídica y la conducta de las partes. Debe usar índices oficiales (por ejemplo, del Banco Central, del INDEC o del área de Trabajo) y adicionar un interés puro no mayor al 6% anual. Debe respetar la prohibición del enriquecimiento sin causa y del abuso del derecho, la buena fe, la equidad, la equivalencia de las prestaciones, la morigeración de resultados excesivos y, en su caso, el esfuerzo compartido, además del principio de congruencia. En las deudas de valor rige el art. 772 del Código Civil y Comercial, y la actualización puede aplicarse una vez cuantificado el crédito en dinero.",
+   "preguntas": [
+    {
+     "pregunta": "¿Qué tope fijó \"Barrios\" para el interés puro sobre el capital actualizado?",
+     "respuesta": "El 6% anual."
+    },
+    {
+     "pregunta": "¿Qué índices deben emplearse para actualizar?",
+     "respuesta": "Índices oficiales, como los del BCRA, el INDEC o el área de Trabajo, según el caso."
+    }
+   ],
+   "fuente": "SCBA, C. 124.096, \"Barrios, Héctor Francisco y otra c/ Lascano, Sandra Beatriz y otra s/ daños y perjuicios\", 17/04/2024, voto del juez Soria, apartado V.17",
+   "autor": "",
+   "enlace": "https://www.scba.gov.ar/includes/descarga.asp?id=54321&n=Ver%20sentencia%20(causa%20C124.096).pdf",
+   "vigencia": "2026-11-29",
+   "etiquetas": [
+    "actualización monetaria",
+    "intereses",
+    "SCBA"
+   ],
+   "vinculos": [
+    "der-barrios-indexacion"
+   ]
   }
  ]
 }
